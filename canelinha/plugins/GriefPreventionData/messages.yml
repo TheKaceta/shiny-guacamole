@@ -1,0 +1,582 @@
+# Use a YAML editor like NotepadPlusPlus to edit this file.  
+# After editing, back up your changes before reloading the server in case you made a syntax error.  
+# Use dollar signs ($) for formatting codes, which are documented here: http://minecraft.gamepedia.com/Formatting_codes
+
+Messages:
+  RespectingClaims:
+    Text: Tá, agora eu respeito essa merda de terreno.
+  IgnoringClaims:
+    Text: Agora tô cagando e andando pra essa porra de terreno.
+  SuccessfulAbandon:
+    Text: Largou essa bosta. Agora cê tem {0} míseros blocos pra usar.
+    Notes: '0: remaining blocks'
+  RestoreNatureActivate:
+    Text: Quer bancar o ecologista, arrombado? Clica com o direito pra restaurar e
+      usa /basicclaims pra parar de frescura.
+  RestoreNatureAggressiveActivate:
+    Text: MODO DEMOLIDOR ATIVADO, FILHO DA PUTA. NÃO usa essa desgraça embaixo do
+      que você quer manter, senão vai pra casa do caralho! Clica com o direito e fode
+      tudo. Usa /basicclaims pra parar.
+  FillModeActive:
+    Text: Modo de preenchimento ativado com raio {0}, seu preenchedor de cu. Clica
+      com o direito e enche essa porra.
+    Notes: '0: fill radius'
+  TransferClaimPermission:
+    Text: Esse comando é só pra quem manda na porra toda. Você não manda.
+  TransferClaimMissing:
+    Text: Tá cego, caralho? Não tem terreno nenhum aqui. Fica na porra do terreno
+      ADM que tu quer passar.
+  TransferClaimAdminOnly:
+    Text: Só terreno de ADM pode ser transferido, sua anta.
+  PlayerNotFound2:
+    Text: Que porra de nome é esse? Não achei esse lixo em lugar nenhum, caralho.
+  TransferTopLevel:
+    Text: Só terreno principal, não essa merdinha de subdivisão. Sai dessa bosta e
+      tenta de novo, retardado.
+  TransferSuccess:
+    Text: Terreno transferido. Foda-se.
+  TrustListNoClaim:
+    Text: Entra na porra do terreno que tu quer bisbilhotar.
+  ClearPermsOwnerOnly:
+    Text: Só o dono dessa merda pode limpar as permissões.
+  UntrustIndividualAllClaims:
+    Text: Fudeu com o {0}, agora ele não acessa mais NENHUM dos seus terrenos. Pra
+      mexer em um só, entra na porra do terreno.
+    Notes: '0: untrusted player'
+  UntrustEveryoneAllClaims:
+    Text: Limpou a permissão de geral em TODOS os seus terrenos. Pra mexer em um só,
+      entra na porra do terreno.
+  NoPermissionTrust:
+    Text: O {0} não te deu permissão pra mexer nas permissões aqui, seu merda.
+    Notes: '0: claim owner''s name'
+  ClearPermissionsOneClaim:
+    Text: Limpou a porra toda neste terreno. Pra limpar em TODOS, fica fora deles.
+  UntrustIndividualSingleClaim:
+    Text: O {0} se fudeu, perdeu o acesso a este terreno. Pra tirar de TODOS, fica
+      fora deles.
+    Notes: '0: untrusted player'
+  OnlySellBlocks:
+    Text: Bloco de terreno é pra VENDER, não pra comprar, seu animal.
+  BlockPurchaseCost:
+    Text: Cada bloco custa {0}. Você tem essa mixaria de {1}.
+    Notes: '0: cost of one block; 1: player''s account balance'
+  ClaimBlockLimit:
+    Text: Já era, otário. Atingiu o limite de blocos. Não compra mais porra nenhuma.
+  InsufficientFunds:
+    Text: Tá pobre, fudido? Precisa de {0} e só tem essa mixaria de {1}. Vai trabalhar,
+      vagabundo.
+    Notes: '0: total cost; 1: player''s account balance'
+  MaxBonusReached:
+    Text: Não dá pra comprar {0} blocos, porra. O servidor limita em {1} essa merda
+      de bônus.
+    Notes: '0: block count; 1: bonus claims limit'
+  PurchaseConfirmation:
+    Text: Roubei {0} da sua conta. Agora cê tem {1} blocos.
+    Notes: '0: total cost; 1: remaining blocks'
+  OnlyPurchaseBlocks:
+    Text: Bloco de terreno é pra COMPRAR, não pra vender, caralho.
+  BlockSaleValue:
+    Text: Cada bloco vale essa bosta de {0}. Cê tem {1} pra vender.
+    Notes: '0: block value; 1: available blocks'
+  NotEnoughBlocksForSale:
+    Text: Cê não tem essa quantidade de bloco pra vender, seu mentiroso do caralho.
+  BlockSaleConfirmation:
+    Text: Joguei {0} na sua conta. Agora você tem {1} blocos de merda.
+    Notes: '0: amount deposited; 1: remaining blocks'
+  AdminClaimsMode:
+    Text: Modo Admin ativado. Qualquer terreno criado vai ser de graça e outros ADMs
+      podem foder com ele.
+  BasicClaimsMode:
+    Text: Voltou pro modo de noob.
+  SubdivisionMode:
+    Text: Modo subdivisão, seu merda. Usa a pá e cria uns puxadinhos nos teus terrenos.
+      /basicclaims pra sair.
+  SubdivisionVideo2:
+    Text: 'Se vira, noob. Ajuda aqui: {0}'
+    Notes: 0:video URL
+  DeleteClaimMissing:
+    Text: Não tem porra de terreno nenhum aqui.
+  DeletionSubdivisionWarning:
+    Text: Essa merda tem subdivisão. Se quer mesmo apagar, digita /deleteclaim de
+      novo, seu teimoso do caralho.
+  DeleteSuccess:
+    Text: Terreno apagado. Que se foda.
+  CantDeleteAdminClaim:
+    Text: Tira a mão, porra. Você não pode apagar terreno de admin.
+  DeleteAllSuccess:
+    Text: Apaguei a porra toda dos terrenos do {0}.
+    Notes: '0: owner''s name'
+  NoDeletePermission:
+    Text: Cê acha que pode apagar terreno? Não pode porra nenhuma.
+  AllAdminDeleted:
+    Text: Apaguei todos os terrenos de admin, foda-se.
+  AdjustBlocksSuccess:
+    Text: 'Ajustei os blocos bônus do {0} em {1}. Total novo dessa bosta: {2}.'
+    Notes: '0: player; 1: adjustment; 2: new total'
+  NotTrappedHere:
+    Text: Dá pra construir aqui, seu inútil. Se salva sozinho, porra.
+  RescuePending:
+    Text: Fica parado que nem um poste por 10 segundos que eu te tiro daí, seu merda.
+  NonSiegeWorld:
+    Text: Sem cerco aqui, otário.
+  AlreadySieging:
+    Text: Já tá num cerco, seu burro do caralho.
+  NotSiegableThere:
+    Text: '{0} não tá protegido aí, seu bosta.'
+    Notes: '0: defending player'
+  SiegeTooFarAway:
+    Text: Tá longe pra caralho pra atacar, seu zé ruela.
+  NoSiegeYourself:
+    Text: Vai atacar a si mesmo, seu retardado? Não fode.
+  NoSiegeDefenseless:
+    Text: O cara tá indefeso, seu covarde de merda. Vai procurar outro.
+  AlreadyUnderSiegePlayer:
+    Text: '{0} já tá se fudendo num cerco. Entra lá e fode ele também!'
+    Notes: '0: defending player'
+  AlreadyUnderSiegeArea:
+    Text: Essa área já tá no meio da merda. Entra lá e participa da putaria!
+  NoSiegeAdminClaim:
+    Text: Sem cerco aqui, caralho. Área de macho.
+  SiegeOnCooldown:
+    Text: Ainda não pode atacar essa porra. Acalma o cu e acha outra vítima.
+  SiegeAlert:
+    Text: SE FUDEU! Tá sob cerco! Se deslogar, já era, morreu. Tem que matar o {0},
+      esperar ele cagar no pau, ou fugir que nem uma putinha.
+    Notes: '0: attacker name'
+  SiegeConfirmed:
+    Text: A putaria começou! Se deslogar, morre. Tem que foder o {0}, botar ele pra
+      correr, ou assumir que é um bosta e vazar.
+    Notes: '0: defender name'
+  AbandonClaimMissing:
+    Text: Entra na porra do terreno que tu quer apagar, ou usa /abandonallclaims,
+      imbecil.
+  NotYourClaim:
+    Text: Tira a mão daí, seu arrombado! Essa porra não é sua!
+  DeleteTopLevelClaim:
+    Text: Pra apagar um puxadinho, entra nele. Senão, usa /abandontoplevelclaim pra
+      apagar essa merda toda de uma vez.
+  AbandonSuccess:
+    Text: Terreno abandonado. Agora cê tem {0} blocos. Grande merda.
+    Notes: '0: remaining claim blocks'
+  ConfirmAbandonAllClaims:
+    Text: Tem certeza que quer jogar TODA A SUA VIDA fora? Confirma essa cagada com
+      /abandonallclaims confirm
+  CantGrantThatPermission:
+    Text: Não pode dar uma permissão que nem você tem, seu animal.
+  GrantPermissionNoClaim:
+    Text: Entra na porra do terreno que você quer dar permissão.
+  GrantPermissionConfirmation:
+    Text: Dei pra {0} a permissão de {1} {2}.
+    Notes: '0: target player; 1: permission description; 2: scope (changed claims)'
+  ManageUniversalPermissionsInstruction:
+    Text: Pra mexer nas permissões de TUDO, fica fora dos terrenos.
+  ManageOneClaimPermissionsInstruction:
+    Text: Pra mexer num terreno só, entra na porra do terreno.
+  CollectivePublic:
+    Text: qualquer um
+    Notes: as in 'granted the public permission to...'
+  BuildPermission:
+    Text: construir
+  ContainersPermission:
+    Text: abrir baú e mexer com bicho
+  AccessPermission:
+    Text: apertar botão e alavanca
+  PermissionsPermission:
+    Text: mandar na porra toda
+  LocationCurrentClaim:
+    Text: nesse lixo aqui
+  LocationAllClaims:
+    Text: em toda essa sua bosta
+  PvPImmunityStart:
+    Text: Tá protegido de porrada enquanto tiver de mão abanando.
+  SiegeNoDrop:
+    Text: Não pode dar item no meio da porradaria, seu burro.
+  DonateItemsInstruction:
+    Text: Pra dar o item que tá na sua mão, clica de novo nesse baú, caralho.
+  ChestFull:
+    Text: Esse baú tá entupido até o cu.
+  DonationSuccess:
+    Text: Item jogado no baú!
+  PlayerTooCloseForFire2:
+    Text: Vai botar fogo perto dos outros, seu piromaníaco filho da puta?
+  TooDeepToClaim:
+    Text: Esse baú tá no cu do mundo, não dá pra proteger. Tira essa merda daí.
+  ChestClaimConfirmation:
+    Text: Baú protegido.
+  AutomaticClaimNotification:
+    Text: Esse baú e os blocos em volta tão protegidos. Ninguém vai roubar sua esmola.
+  AutomaticClaimOtherClaimTooClose:
+    Text: Não dá pra criar terreno pro seu baú, tem outra bosta muito perto!
+  UnprotectedChestWarning:
+    Text: ESSE BAÚ TÁ DESPROTEGIDO, SEU MERDA. Pega uma pá de ouro e protege essa
+      porra.
+  ThatPlayerPvPImmune:
+    Text: Não pode bater em aleijado, seu covarde.
+  CantFightWhileImmune:
+    Text: Não pode sair na porrada se você é um cagão protegido, porra.
+  NoDamageClaimedEntity:
+    Text: Essa porra é do {0}, seu ladrão de merda.
+    Notes: '0: owner name'
+  ShovelBasicClaimMode:
+    Text: A pá voltou a ser ferramenta de noob.
+  RemainingBlocks:
+    Text: Cê ainda pode pegar mais {0} blocos de merda.
+    Notes: '0: remaining blocks'
+  CreativeBasicsVideo2:
+    Text: 'Aprende a pegar terra aqui, inútil: {0}'
+    Notes: '{0}: video URL'
+  SurvivalBasicsVideo2:
+    Text: 'Aprende a pegar terra aqui, inútil: {0}'
+    Notes: '{0}: video URL'
+  TrappedChatKeyword:
+    Text: preso;fudido;travado
+    Notes: When mentioned in chat, players get information about the /trapped command
+      (multiple words can be separated with semi-colons)
+  TrappedInstructions:
+    Text: Tá preso aí que nem um animal, seu burro? Usa /trapped, seu inútil.
+  PvPNoDrop:
+    Text: Não pode dropar item no meio do quebra-pau, caralho.
+  SiegeNoTeleport:
+    Text: Não pode teleportar pra fora da zona de guerra, seu cagão.
+  BesiegedNoTeleport:
+    Text: Não pode teleportar pra dentro da zona de guerra, seu burro.
+  SiegeNoContainers:
+    Text: Sem abrir baú no meio da guerra, porra.
+  PvPNoContainers:
+    Text: Sem abrir baú no meio da porradaria, caralho.
+  PvPImmunityEnd:
+    Text: Agora pode levar porrada.
+  NoBedPermission:
+    Text: O {0} não deixou você dormir na cama dele, seu folgado do caralho.
+    Notes: '0: claim owner'
+  NoWildernessBuckets:
+    Text: Só pode jogar balde dentro da sua favela ou debaixo da terra, porra.
+  NoLavaNearOtherPlayer:
+    Text: Vai tacar lava no {0}, seu filho da puta?
+    Notes: '0: nearby player'
+  TooFarAway:
+    Text: Longe pra caralho.
+  BlockNotClaimed:
+    Text: Ninguém quis essa bosta de bloco.
+  BlockClaimed:
+    Text: Esse bloco é do {0}.
+    Notes: '0: claim owner'
+  SiegeNoShovel:
+    Text: Guarda essa pá, você tá numa guerra, porra!
+  RestoreNaturePlayerInChunk:
+    Text: Não dá pra restaurar, o {0} tá lá no meio, caralho.
+    Notes: '0: nearby player'
+  NoCreateClaimPermission:
+    Text: Cê não tem permissão pra pegar terra, seu sem-terra fudido.
+  ResizeNeedMoreBlocks:
+    Text: Não tem bloco suficiente pra essa merda. Precisa de mais {0}.
+    Notes: '0: how many needed'
+  NoCreativeUnClaim:
+    Text: Não pode devolver essa terra, seu merda. Só pode aumentar ou criar mais
+      bosta.
+  ClaimResizeSuccess:
+    Text: Terreno redimensionado. Sobrou {0} blocos.
+    Notes: '0: remaining blocks'
+  ResizeFailOverlap:
+    Text: Não dá pra redimensionar aqui, vai passar por cima de outro terreno, seu
+      cego do caralho.
+  ResizeStart:
+    Text: Redimensionando essa porra. Usa a pá no outro canto.
+  ResizeFailOverlapSubdivision:
+    Text: Não pode criar um puxadinho aqui, vai foder outra subdivisão. Usa /abandonclaim
+      pra apagar essa merda.
+  SubdivisionStart:
+    Text: Canto da subdivisão marcado. Agora marca o canto oposto dessa nova merda.
+  CreateSubdivisionOverlap:
+    Text: A área que cê escolheu tá em cima de outra subdivisão, seu burro.
+  SubdivisionSuccess:
+    Text: Puxadinho criado. Chama seus amigos noobs com /trust.
+  CreateClaimFailOverlap:
+    Text: Não pode criar terreno aqui, vai foder seu outro terreno. Usa /abandonclaim
+      e apaga essa bosta.
+  CreateClaimFailOverlapOtherPlayer:
+    Text: Não pode criar terreno aqui, vai invadir a área do {0}, seu fdp.
+    Notes: '0: other claim owner'
+  ClaimsDisabledWorld:
+    Text: Não pode pegar terra nesse mundo de merda.
+  ClaimStart:
+    Text: Canto marcado. Agora marca o outro canto pra pegar seu pedaço de bosta.
+      Pra cancelar, joga a pá no lixo.
+  NewClaimTooNarrow:
+    Text: Essa merda de terreno é muito fina. Tem que ter pelo menos {0} de largura.
+    Notes: '0: minimum claim width'
+  CreateClaimInsufficientBlocks:
+    Text: Não tem bloco pra essa área toda, seu pobre. Precisa de mais {0} blocos.
+    Notes: '0: additional blocks needed'
+  AbandonClaimAdvertisement:
+    Text: Pra apagar outro terreno e liberar bloco, usa /abandonclaim.
+  CreateClaimFailOverlapShort:
+    Text: A área que você quer tá em cima de outro terreno, seu otário.
+  CreateClaimSuccess:
+    Text: Terreno criado. Agora chama seus amigos com /trust pra essa favela.
+  SiegeWinDoorsOpen:
+    Text: Parabéns, seu merda. Pode apertar os botões e alavancas por um tempo.
+  RescueAbortedMoved:
+    Text: SE MOVEU, SEU ANIMAL! Resgate cancelado.
+  SiegeDoorsLockedEjection:
+    Text: Acabou o tempo de roubar, seu ladrão. Vaza do terreno.
+  NoModifyDuringSiege:
+    Text: Não pode mexer no terreno no meio da guerra, caralho.
+  OnlyOwnersModifyClaims:
+    Text: Só o {0} pode mexer nessa porra.
+    Notes: '0: owner name'
+  NoBuildUnderSiege:
+    Text: Esse terreno tá sendo atacado pelo {0}. Ninguém constrói porra nenhuma aqui.
+    Notes: '0: attacker name'
+  NoBuildPvP:
+    Text: Não pode construir no meio da porradaria.
+  NoBuildPermission:
+    Text: Cê acha que pode construir aqui, seu merda? O {0} não deixou, otário.
+    Notes: '0: owner name'
+  NonSiegeMaterial:
+    Text: Esse material é duro pra caralho, não quebra.
+  NoOwnerBuildUnderSiege:
+    Text: Não pode construir enquanto tá apanhando.
+  NoAccessPermission:
+    Text: O {0} não te deu permissão pra usar essa merda.
+    Notes: '0: owner name.  access permission controls buttons, levers, and beds'
+  NoContainersSiege:
+    Text: O terreno tá sendo atacado pelo {0}. Ninguém abre baú porra nenhuma agora.
+    Notes: '0: attacker name'
+  NoContainersPermission:
+    Text: O {0} não deixou você mexer nas coisas dele, seu ladrão de merda.
+    Notes: '0: owner''s name.  containers also include crafting blocks'
+  OwnerNameForAdminClaims:
+    Text: um deus
+    Notes: as in 'You don't have an administrator's permission to build here.'
+  ClaimTooSmallForEntities:
+    Text: O terreno é pequeno demais pra essa porra. Aumenta essa merda.
+  TooManyEntitiesInClaim:
+    Text: Já tem bicho demais nessa merda. Aumenta o terreno ou mata uns aí.
+  YouHaveNoClaims:
+    Text: Cê é um sem-terra fudido, não tem porra nenhuma.
+  ConfirmFluidRemoval:
+    Text: Se abandonar essa porra, a lava vai junto. Se tem certeza dessa cagada,
+      usa /abandonclaim de novo.
+  AutoBanNotify:
+    Text: Baniu o arrombado {0}({1}). Foda-se ele, vê os logs.
+  AdjustGroupBlocksSuccess:
+    Text: 'Ajustei os blocos bônus dos merdas com a permissão {0} em {1}. Novo total:
+      {2}.'
+    Notes: '0: permission; 1: adjustment amount; 2: new total bonus'
+  InvalidPermissionID:
+    Text: Digita um nome de jogador ou uma permissão entre [colchetes], seu analfabeto
+      do caralho.
+  HowToClaimRegex:
+    Text: (^|.*\W)como\W.*\W(pegar|proteger|terreno)(\W.*|$)
+    Notes: This is a Java Regular Expression.  Look it up before editing!  It's used
+      to tell players about the demo video when they ask how to claim land.
+  NoBuildOutsideClaims:
+    Text: Não pode construir aqui fora, seu favelado. Pega um terreno primeiro, porra.
+  PlayerOfflineTime:
+    Text: '  Morreu faz {0} dias.'
+    Notes: '0: number of full days since last login'
+  BuildingOutsideClaims:
+    Text: Os outros podem foder com tuas construções aqui. Cria a porra de um terreno
+      pra proteger tuas merdas!
+  TrappedWontWorkHere:
+    Text: Fudeu. Não achei um lugar seguro pra te jogar. Chama um admin e não enche
+      o saco.
+  CommandBannedInPvP:
+    Text: Não pode usar esse comando no meio da porradaria, seu burro.
+  UnclaimCleanupWarning:
+    Text: A terra que cê largou pode ser fudida por outros ou limpa pelos admins.
+      Se fez alguma merda que quer guardar, pega de volta.
+  BuySellNotConfigured:
+    Text: Compra e venda de bloco tá desativada, seu fudido.
+  NoTeleportPvPCombat:
+    Text: Não pode teleportar enquanto tá na porrada, seu cagão.
+  NoTNTDamageAboveSeaLevel:
+    Text: 'Aviso: TNT não fode bloco acima do nível do mar.'
+  NoTNTDamageClaims:
+    Text: 'Aviso: TNT não fode bloco que tem dono.'
+  IgnoreClaimsAdvertisement:
+    Text: Pra cagar pra isso, usa /ignoreclaims.
+  NoPermissionForCommand:
+    Text: Quem você pensa que é? Não tem permissão pra essa porra, seu lixo.
+  ClaimsListNoPermission:
+    Text: Tá querendo bisbilhotar a vida dos outros, seu curioso de merda? Não pode.
+  ExplosivesDisabled:
+    Text: Terreno protegido de explosão. Usa /claimexplosions de novo pra desativar
+      essa frescura.
+  ExplosivesEnabled:
+    Text: Agora essa porra pode explodir. Usa /claimexplosions de novo pra proteger.
+  ClaimExplosivesAdvertisement:
+    Text: Pra deixar a TNT foder tudo nesse terreno, usa /claimexplosions.
+  PlayerInPvPSafeZone:
+    Text: O maluco tá na zona segura, seu covarde.
+  NoPistonsOutsideClaims:
+    Text: 'Aviso: Pistão não funciona fora dos terrenos, porra.'
+  SoftMuted:
+    Text: Calei a boca do {0} um pouquinho.
+    Notes: '0: The changed player''s name.'
+  UnSoftMuted:
+    Text: Deixei o {0} falar de novo.
+    Notes: '0: The changed player''s name.'
+  DropUnlockAdvertisement:
+    Text: Ninguém pode pegar tuas merdas do chão a não ser que tu use /unlockdrops,
+      seu burro.
+  PickupBlockedExplanation:
+    Text: Não pode pegar isso a não ser que o {0} use /unlockdrops.
+    Notes: '0: The item stack''s owner.'
+  DropUnlockConfirmation:
+    Text: Desbloqueou tuas merdas dropadas. Agora qualquer um pode pegar (até tu morrer
+      de novo, seu bosta).
+  DropUnlockOthersConfirmation:
+    Text: Desbloqueou os drops do {0}.
+    Notes: '0: The owner of the unlocked drops.'
+  AdvertiseACandACB:
+    Text: Usa /acb pra se dar mais blocos, ou /adminclaims pra criar um terreno de
+      admin, seu merda.
+  AdvertiseAdminClaims:
+    Text: Cria um terreno de admin com /adminclaims, que você vai dividir com outros
+      deuses.
+  AdvertiseACB:
+    Text: Usa /acb pra se dar mais blocos, seu noob.
+  NotYourPet:
+    Text: Esse bicho é do {0} até ele te dar com /givepet, seu ladrão de galinha.
+    Notes: '0: owner name'
+  PetGiveawayConfirmation:
+    Text: Bicho transferido.
+  PetTransferCancellation:
+    Text: Doação de bicho cancelada.
+  ReadyToTransferPet:
+    Text: Pronto pra dar o bicho. Clica com o direito no pet que tu quer largar, ou
+      cancela com /givepet cancel.
+  AvoidGriefClaimLand:
+    Text: Para de ser burro! Pega a porra de um terreno e ninguém vai te foder.
+  BecomeMayor:
+    Text: Subdivide tua favela e vira o prefeito dessa merda.
+  ClaimCreationFailedOverClaimCountLimit:
+    Text: Já tem terreno demais, seu latifundiário de merda. Usa /abandonclaim e apaga
+      um.
+  CreateClaimFailOverlapRegion:
+    Text: Não pode pegar tudo isso porque aqui você não manda porra nenhuma.
+  ResizeFailOverlapRegion:
+    Text: Não tem permissão pra construir aí, então não pode pegar essa área, seu
+      bosta.
+  ShowNearbyClaims:
+    Text: Achei {0} terrenos de merda.
+    Notes: '0: Number of claims found.'
+  NoChatUntilMove:
+    Text: Tem que se mexer antes de falar, seu bot do caralho. Chega de spam nessa
+      porra. :)
+  SiegeImmune:
+    Text: Esse aí é imune a /siege, não adianta.
+  SetClaimBlocksSuccess:
+    Text: Bloco acumulado atualizado, foda-se.
+  IgnoreConfirmation:
+    Text: Agora você tá ignorando esse bosta no chat.
+  NotIgnoringPlayer:
+    Text: Você não tá ignorando esse cara, caralho.
+  UnIgnoreConfirmation:
+    Text: Agora você não tá mais ignorando esse merda.
+  SeparateConfirmation:
+    Text: Agora esses dois bostas vão se ignorar no chat.
+  UnSeparateConfirmation:
+    Text: Agora esses dois merdas não vão mais se ignorar.
+  NotIgnoringAnyone:
+    Text: Você não tá ignorando ninguém, seu antissocial do caralho.
+  TrustListHeader:
+    Text: 'Quem pode mexer nessa porra:'
+    Notes: '0: The claim''s owner'
+  Manage:
+    Text: Gerenciar
+  Build:
+    Text: Construir
+  Containers:
+    Text: Baús
+  Access:
+    Text: Acesso
+  HasSubclaimRestriction:
+    Text: Esse puxadinho não herda porra nenhuma do terreno principal.
+  StartBlockMath:
+    Text: '{0} blocos por jogar + {1} bônus = {2} de bosta total.'
+  ClaimsListHeader:
+    Text: 'Seus terrenos de merda:'
+  ContinueBlockMath:
+    Text: ' (-{0} blocos)'
+  EndBlockMath:
+    Text: ' = sobrou {0} blocos pra gastar'
+  NoClaimDuringPvP:
+    Text: Não pode pegar terra no meio da porrada, seu demente.
+  UntrustAllOwnerOnly:
+    Text: Só o dono pode foder com as permissões.
+  ManagersDontUntrustManagers:
+    Text: Só o dono do terreno pode rebaixar um gerente, porra.
+  BookAuthor:
+    Text: O Pica Grossa
+  BookTitle:
+    Text: Como Pegar Terra, Seu Noob
+  BookIntro:
+    Text: Pega a porra de um terreno pra proteger tuas tralhas! Clica no link e aprende
+      em 3 minutos, seu preguiçoso.
+  BookDisabledChestClaims:
+    Text: '  Nesse servidor, botar baú NÃO cria terreno, seu animal.'
+  BookUsefulCommands:
+    Text: 'Comandos que talvez um inútil como você use:'
+  BookLink:
+    Text: 'Clica aqui, porra: {0}'
+    Notes: '{0}: video URL'
+  BookTools:
+    Text: As ferramentas pra essa merda são {0} e {1}.
+    Notes: '0: claim modification tool name; 1:claim information tool name'
+  ResizeClaimTooNarrow:
+    Text: Essa merda tá fina demais. Tem que ter pelo menos {0} de largura.
+    Notes: '0: minimum claim width'
+  ResizeClaimInsufficientArea:
+    Text: Esse terreno é uma bosta, pequeno demais. Tem que ter pelo menos {0} blocos.
+    Notes: '0: minimum claim area'
+  NoProfanity:
+    Text: CALA A BOCA E PARA DE XINGAR, SEU ARROMBADO!
+  PlayerNotIgnorable:
+    Text: Não pode ignorar esse aí.
+  NoEnoughBlocksForChestClaim:
+    Text: Você não tem bloco, seu pobre de merda. Nenhum terreno foi criado pra você.
+      Usa /claimslist pra ver tua miséria.
+  IsIgnoringYou:
+    Text: O maluco tá cagando pra você, seu lixo. Ninguém te quer aqui.
+  MustHoldModificationToolForThat:
+    Text: Tem que tá segurando uma pá de ouro pra fazer isso, imbecil.
+  StandInClaimToResize:
+    Text: Entra na porra do terreno que tu quer redimensionar.
+  ClaimsExtendToSky:
+    Text: O terreno vai até o céu, caralho.
+  ClaimsAutoExtendDownward:
+    Text: O terreno vai até o inferno quando você cava.
+  MinimumRadius:
+    Text: O raio mínimo é {0}, seu merda.
+    Notes: '0: minimum radius'
+  RadiusRequiresGoldenShovel:
+    Text: Tem que tá segurando a porra da pá de ouro pra usar raio.
+  ClaimTooSmallForActiveBlocks:
+    Text: Teu terreno é um lixo, pequeno demais pra bloco ativo (funil, spawner, beacon...).
+      Aumenta essa merda primeiro.
+  TooManyActiveBlocksInClaim:
+    Text: Já tem bloco ativo demais nesse lixo. Aumenta essa porra ou quebra umas
+      merdas aí.
+  ConsoleOnlyCommand:
+    Text: Esse comando é só pro console, seu noob do caralho.
+  WorldNotFound:
+    Text: Não achei essa porra de mundo.
+  AdjustBlocksAllSuccess:
+    Text: Ajustei os blocos bônus de todos os fudidos online em {0}.
+    Notes: '0: adjustment amount'
+  TooMuchIpOverlap:
+    Text: Tem gente demais logada nesse IP de merda.
+  StandInSubclaim:
+    Text: Tem que estar num puxadinho pra restringir essa porra.
+  SubclaimRestricted:
+    Text: As permissões desse puxadinho agora foda-se o terreno principal.
+  SubclaimUnrestricted:
+    Text: As permissões desse puxadinho agora vão copiar do terreno principal.
+  NetherPortalTrapDetectionMessage:
+    Text: Parece que cê tá preso num portal do nether que nem um idiota. A gente te
+      tira daí em uns segundos, seu bosta!
+    Notes: Sent to player on join, if they left while inside a nether portal.
+

@@ -1,0 +1,403 @@
+# um '#' no final da linha significa que só o admin FDP vai ver essa mensagem, se não tiver, qualquer Zé Ruela com permissão pode ver
+prefix: '&7[&9Caça-&dPrêmios&7] &8» &r'
+# O prefixo e sufixo aparecem no nome de todo fudido com umas exceções - pode usar placeholderapi aqui, se souber o que é isso, seu noob
+player-prefix: ''
+player-suffix: ''
+unknown-number: '&cQue número é esse, seu analfabeto do caralho?!'
+unknown-player: '&cNão achei esse bosta do &4{receiver}&c em lugar nenhum!'
+unknown-command: '&dDigita &9/bounty help &d pra ver os comandos, seu animal.'
+unknown-material: '&cQue porra de material é esse: &7{material}, seu demente?'
+bounty-success: '&aBotei a cabeça do &e{receiver}&a a prêmio por &e{amount}&a, foda-se! Recompensa total: &e{bounty}'
+bounty-receiver: '&4O corno do {player} &cbotou tua cabeça a prêmio por &4{amount}&c! Recompensa total pela tua alma sebosa: &4{bounty}'
+bounty-broadcast: '&eO arrombado do {player}&6 botou uma recompensa de &f{amount}&6 na cabeça do &e{receiver}&6! Recompensa total: &f{bounty}'
+extended-bounty-broadcast: # pode usar até 8 linhas nessa merda aqui
+  - ''
+  - '      &6&l&nPROCURADO, FILHO DA PUTA!'
+  - ''
+  - '  &fO corno do {player}&7 botou'
+  - '  &7uma recompensa de &a{amount}'
+  - '  &7na cabeça do &4{receiver}&7!'
+  - '  &7Recompensa Total: &a{bounty}'
+claim-bounty-broadcast: '&eO cagão do {player}&6 pegou a recompensa de &f{amount}&6 pela cabeça do &e{receiver}&6!'
+enable-broadcast: '&eSua frescura de notificação agora tá &a{notification}&e!'
+disable-broadcast: '&eVocê &cdesativou &ea porra da notificação de recompensa!'
+no-permission: '&cQuem você pensa que é, seu arrombado? Não tem permissão pra essa porra!'
+broke: '&cTá pobre, fudido? Não tem grana pra essa porra! &8Precisa de: &7{amount}'
+no-bounty: '&4O lixo do {receiver} &cnão tem recompensa nenhuma, seu otário!'
+check-bounty: '&eO merda do {receiver}&a tem uma recompensa de &e{amount}&a.'
+list-setter: '&e{player} &7> &a{amount} &7{items} &8{time}'
+list-total: '&e{player} &7> &a{amount}'
+offline-bounty: '&eO {player}&6 botou uma recompensa de &e{amount}&6 na tua cabeça enquanto tu tava cagando fora do jogo!'
+success-remove-bounty: '&aTirei a recompensa daquele bosta do &2{receiver}&a com sucesso.' #
+success-edit-bounty: '&aEditei a recompensa daquele merda do &2{receiver}&a.' #
+no-setter: '&4O {player} &cnão botou recompensa nenhuma no {receiver}, seu mentiroso do caralho' #
+repeat-command-bounty: '&6Digita essa porra de novo nos próximos 30 segundos pra confirmar a compra da sua própria cabeça de merda por &e{amount}&6.'
+repeat-command-immunity: '&6Digita essa porra de novo nos próximos 30 segundos pra confirmar a compra de imunidade de cagão por &e{amount}&6.'
+permanent-immunity: '&6O arrombado do {player} &eé imune a recompensas!'
+scaling-immunity: '&6O cuzão do {player} &eé imune a recompensas menores que &e{amount}&6.'
+time-immunity: '&6O merda do {player} &eé imune a recompensas por &e{time}&6.'
+buy-permanent-immunity: '&aComprou imunidade permanente, seu cagão.'
+buy-scaling-immunity: '&aComprou imunidade pra recompensa de pobre abaixo de &2{amount}&a.'
+buy-time-immunity: '&aComprou imunidade de merda por &2{time}&a.'
+grace-period: '&cA cabeça do &4{player}&c acabou de ser pega, seu afobado do caralho. Espera &4{time}&c pra tentar de novo.'
+new-player-immunity: '&4O {player}&c é um noob de merda que acabou de chegar. Espera &4{time}&c pra foder com ele.'
+min-bounty: '&cA recompensa tem que ser no mínimo essa miséria de &4{amount}&c.'
+max-bounty: '&cO máximo pra recompensa é &4{amount}&c, seu milionário de bosta.'
+already-bought-perm: '&cVocê já tem imunidade permanente, seu animal!'
+removed-immunity: '&aTirei sua imunidade de merda. Agora se fode aí.'
+removed-other-immunity: '&aTirei a imunidade daquele bosta do &2{receiver}&a.' #
+no-immunity: '&cVocê não comprou porra de imunidade nenhuma!'
+no-immunity-other: '&4O merda do {receiver} &cnão tem imunidade, seu burro!'
+immunity-expire: '&cSua imunidade de cagão acabou. Já era, otário!'
+permission-immunity: '&cVocê tem imunidade por causa de uma permissão, seu arrombado: &7{permission}&c.'
+expired-bounty: '&eSua recompensa no lixo do &6{player}&e já era, expirou.'
+refund: '&eTe devolvi essa esmola de &f{amount}&e porque {reason}'
+refund-reason-expire: sua recompensa no fudido do &f{player}&e expirou.
+refund-reason-remove: sua recompensa no merda do &f{player}&e foi removida.
+refund-reason-bounty-cancel: sua recompensa no otário do &f{player}&e foi cancelada.
+refund-reason-gui-shutdown: o servidor caiu enquanto você adicionava uma recompensa, seu zicado.
+refund-reason-reward-head: 'a cabeça do &f{player}&e foi pega, foda-se.'
+bounty-tracker-name: '&eRastreador de Corno: &6&l{player}'
+bounty-tracker-lore:
+- ''
+- '&7Segue essa bússola de merda'
+- '&7pra achar o cuzão do {player}'
+- ''
+empty-tracker-name: '&fRastreador Vazio'
+empty-tracker-lore:
+- ''
+- '&7Clica num cartaz de procurado'
+- '&7ou crafta com a cabeça de um'
+- '&7jogador pra rastrear um fudido.'
+- ''
+tracker-offline: '&7*morreu*'
+tracker-no-permission: '&cSem permissão, seu bosta.'
+tracker-give: '&eVocê deu pro &6{receiver}&e uma bússola que acha o &6{player}&e.' #
+tracker-receive: '&eTe deram um rastreador pra achar o &6{player}&e.'
+tracker-receive-empty: '&eTe deram um rastreador vazio. Clica num cartaz ou crafta com uma cabeça pra usar essa merda.'
+tracked-notify: '&c&lTEM UM FILHO DA PUTA TE RASTREANDO!'
+bounty-top: '&9&l{rank}. &d{player} &7> &a{amount}'
+bounty-top-title: '&7&m           &r &d&lTop dos &9&lFudidos &7&m           '
+bounty-voucher-name: '&6Recompensa do {player}&e pega no valor de &a{bounty}&e.'
+bounty-voucher-lore:
+- ''
+- '&2Dado para o corno do {receiver}'
+- '&7Clica com o direito pra pegar'
+- '&7a recompensa desse merda'
+- ''
+redeem-voucher: '&aPegou o voucher de {amount} com sucesso, seu sortudo do caralho!'
+big-bounty: '&eSua recompensa é grande pra caralho, parabéns seu merda!'
+whitelisted-players: '&fSeus amiguinhos protegidos:&7' # os nomes dos otários vem depois
+whitelist-max: '&cJá tem protegido demais na sua lista, seu arrombado.'
+whitelist-reset: '&fSua lista de protegidos foi pro caralho.'
+whitelist-change: '&eSua lista de protegidos foi alterada.'
+whitelist-toggle: '&fSua lista de protegidos tá no modo normal.'
+blacklist-toggle: '&fSua lista agora é uma lista negra, pra foder com os outros.'
+whitelist-lore:
+- '&f&lEsse otário tá protegido.'
+- ''
+blacklist-lore:
+- '&f&lEsse fudido tá na lista negra.'
+- ''
+whitelist-notify:
+- '&fVocê tá protegido nessa recompensa, seu cagão!'
+- ''
+not-whitelisted:
+- '&cParte dessa recompensa é só pra amiguinho.'
+- ''
+death-tax: '&cVocê morreu por causa de uma recompensa, seu bosta. Perdeu &4{items}&c.'
+max-setters: '&cJá tem gente demais querendo a cabeça desse fudido.'
+map-name: '&6&lPROCURADO: &f{player}'
+map-lore:
+- ''
+- '&6&oRECOMPENSA DE MERDA:'
+- '&2{amount}'
+- '&6&oATÉ O MOMENTO:'
+- '&7{time}'
+- ''
+map-give: '&eVocê deu pro &6{receiver}&e um cartaz de procurado do {player}.' #
+map-receive: '&eTe deram um cartaz de procurado do &6{player}&e.'
+admin-edit-lore: #
+  - '&cEsquerdo pra Apagar essa Bosta'
+  - '&eDireito pra Editar essa Merda'
+  - ''
+buy-back-lore:
+- '&9Esquerdo pra comprar sua cabeça de volta por &a{amount}'
+- ''
+murder: '&cSua recompensa aumentou por matar o lixo do &4{player}&c!'
+any-kill-head-name: '&c&lCabeça do &4{player}'
+any-kill-head-lore: []
+reward-head-name: '&c&lCabeça do &4{player}'
+reward-head-lore:
+- ''
+- '&4Essa cabeça valia uma recompensa de {amount}'
+- '&4que foi pega pelo arrombado'
+- '&c&o{killer}'
+- ''
+update-stat: '&6O status de &f{leaderboard_name} &edo {player} &eagora é {amount}.'
+self-set-deny: '&4Vai botar recompensa em si mesmo, seu retardado do caralho?'
+entity-remove: '&a{amount} entidades foram pra casa do caralho.'
+prompt-cancel: '&eCancelou a porra do prompt.'
+prompt-expire: '&cO prompt expirou, seu lerdo da porra.'
+combat-tag: '&eTomou no cu, tá em combate! Não desloga por &f{time}&e ou morre, seu cagão.'
+combat-safe: '&aAgora pode vazar, seu medroso.'
+wait-command: '&cEspera &f{time}&c antes de usar essa porra de novo, seu afobado.'
+give-tracker-lore:
+- '&fEsquerdo pra pegar um rastreador'
+give-poster-lore:
+- '&fDireito pra pegar um cartaz'
+view-bounty-lore:
+- '&fDropa pra ver mais dessa merda.'
+remove-bounty-lore: #
+  - '&cEsquerdo pra Remover essa Porra'
+edit-bounty-lore: #
+  - '&eDireito pra Editar essa Bosta'
+no-empty-tracker: '&cVocê não tem um rastreador vazio na mão, seu cego do caralho.'
+stolen-bounty: '&aVocê roubou a recompensa de {amount} que o &2{player}&a botou em você, seu ladrão de merda!'
+stolen-bounty-broadcast: '&eO &e{receiver}&6 roubou a recompensa de &f{amount}&6 que o &e{player}&6 botou nele! Nova recompensa: &f{bounty}'
+challenge-completion: '&5Completou um desafio de merda. Usa &d/bounty challenges &5pra ver.'
+challenge-gui-claim: '&5Clica pra pegar sua recompensa de bosta'
+challenge-claim-deny: '&cNão pode pegar essa porra de desafio!'
+trickle-bounty: '&2{amount}&e da recompensa do &6{player} &efoi transferido pra sua, seu fudido.'
+natural-death: '&2{amount}&e da sua recompensa foi pro ralo porque você morreu que nem um bosta.'
+bedrock-open-gui: '&eAbrindo essa porra de menu...' # deixa em branco '' se não quiser essa merda
+paused: '&cO plugin de recompensa tá pausado. Pra usar, digita &a/bounty unpause&c, seu animal.' #
+bounty-set-cooldown: '&cEspera &f{time}&c pra botar outra recompensa, seu apressado do caralho.'
+update-notification: "&eTem atualização nova, seu merda. Versão atual: &6{current} &eÚltima Versão: &a{latest} \n&eBaixa essa porra aqui: &7https://www.spigotmc.org/resources/104484/"
+skip-update: '&f&o&nClica pra pular essa bosta de update.'
+disable-update-notification: '&7&o&nClica pra desativar essa notificação de merda.'
+edit-bounty-clickable: '&6Pra editar a recompensa do &e{receiver}&e, &e&lCLICA NESSA MERDA &6e digita o valor. &7(ex: 10, -500, ou 10k)'
+edit-setter-clickable: '&6Pra editar o valor que o &e{player}&e botou no &e{receiver}&e, &e&lCLICA NESSA PORRA &6e digita o valor. &7(ex: 10, -500, ou 10k)'
+deny-entry: '&c&lÔ SEU MERDA! &7Não pode entrar aqui com recompensa na cabeça, seu procurado do caralho.'
+deny-exit: '&c&lEI SEU ARROMBADO! &7Não pode sair daqui com recompensa na cabeça, vai se foder aí dentro.'
+blocked-bounty-command: '&cNão pode usar esse comando com recompensa na cabeça! &7&o(/bounty)'
+hunt-broadcast: '&eO &e{player}&6 começou uma caçada na cabeça do &e{receiver}&6! Tempo pra pegar: &f{time}&6. Digita &7/bounty hunt join {receiver}&6 pra entrar na putaria.'
+hunt-end: '&6A caçada na cabeça do &e{receiver}&6 acabou, foda-se!'
+no-hunt-found: '&cNão achei caçada nenhuma pra esse bosta do &4{player}&c!'
+max-hunts-joined: '&cJá entrou em caçada demais, seu viciado do caralho!'
+max-hunts-active: '&cJá tem caçada demais rolando, porra.'
+minimum-duration: '&cO tempo mínimo pra essa merda de caçada é {time} minutos.'
+own-hunt: '&cVai entrar na sua própria caçada, seu retardado?'
+extend-hunt: '&aVocê estendeu o tempo da caçada na cabeça do &f{player}&a!'
+hunt-join: '&aVocê entrou na caçada pela cabeça do &f{player}&a!'
+hunt-leave: '&eVocê vazou da caçada pela cabeça do &f{player}&e!'
+not-in-hunt: '&cVocê não tá nessa caçada, seu merda.'
+list-hunts: '&eCaçadas de merda ativas:'
+list-hunt-players: '&eOtários participando da caçada pelo &f{player}&e:'
+excluded-bounty-item: '&cNão pode botar recompensa com essa bosta de &f{material}&c.'
+bounty-stat:
+  all:
+    name: Desde Sempre
+    long: '&eSua recompensa total desde que nasceu é &2{amount}&e.'
+    short: '&6Recompensa total: &e{amount}'
+  kills:
+    name: Abates
+    long: '&eVocê matou &6{amount}&e procurados de merda.'
+    short: '&6Abates: &e{amount}'
+  claimed:
+    name: Recompensas Pegas
+    long: '&eVocê já pegou &2{amount}&e em recompensas.'
+    short: '&6Recompensas: &e{amount}'
+  deaths:
+    name: Mortes
+    long: '&eVocê já morreu que nem um bosta &6{amount}&e vezes com recompensa na cabeça.'
+    short: '&6Mortes: &e{amount}'
+  set:
+    name: Recompensas Colocadas
+    long: '&eVocê já botou &6{amount}&e recompensas na cabeça dos outros.'
+    short: '&6Recompensas colocadas: &e{amount}'
+  immunity:
+    name: Imunidade de Cagão
+    long: '&eVocê gastou &2{amount}&e pra ser um cagão imune.'
+    short: '&6Imunidade: &e{amount}'
+  current:
+    name: Atual
+help:
+  title: '&7&m              &9&l Guia dos &d&lArrombados &7&m              '
+  footer: '&7&m         {prev}&7&m          &7[{page}]&7&m          {next}&7&m         '
+  next-page: '&7Página Seguinte, seu lerdo'
+  next-text: '&a&l⋙⋙⋙'
+  next-deny: '&7&m     '
+  previous-page: '&7Página Anterior, seu burro'
+  prev-text: '&a&l⋘⋘⋘'
+  prev-deny: '&7&m     '
+  basic:
+  - '&1A taxa dessa porra é: &5{tax}%'
+  - '&1Proteger um amiguinho custa: {whitelist_cost} por cabeça.'
+  - '&9/bounty help &8- &dMostra essa mensagem inútil aqui.'
+  - '&9/bounty tutorial &8- &dMostra um tutorial pra retardado.'
+  - '&9/bounty bdc &8- &dLiga/desliga a porra da notificação.'
+  view:
+  - '&9/bounty check (jogador) <list> &8- &dVê a recompensa de um merda.'
+  - '&9/bounty list &8- &dLista todos os fudidos com recompensa.'
+  - '&9/bounty &8- &dAbre a porra do menu.'
+  stats:
+  - '&9/bounty top (all/kills/claimed/deaths/set/immunity) <list> &8- &dMostra os 10 mais fodidos.'
+  - '&9/bounty stat (all/kills/claimed/deaths/set/immunity) &8- &dVê seus status de merda.'
+  - '&9/bounty stat (all/kills/claimed/deaths/set/immunity) (jogador) &8- &dVê os status de outro bosta.'
+  set:
+  - '&9/bounty (jogador) (valor) <protegidos> &8- &dBota recompensa num arrombado.'
+  - '&9/bounty (jogador) (material):(valor),(material):(valor),... <protegidos> &8- &dBota recompensa de item num otário.'
+  - '&9/bounty set <offline> &8- &dAbre o menu de colocar recompensa.'
+  whitelist:
+  - '&9/bounty whitelist (add/remove/set) (protegidos) &8- &dMuda quem pode pegar as recompensas que você bota.'
+  - '&9/bounty whitelist <offline> &8- &dAbre o menu de protegidos.'
+  - '&9/bounty whitelist reset &8- &dZera sua lista de amiguinhos.'
+  - '&9/bounty whitelist view &8- &dMostra seus protegidos no chat.'
+  blacklist:
+  - '&9/bounty whitelist toggle &8- &dMuda sua lista pra lista negra ou vice-versa, pra foder geral.'
+  buy-own:
+  - '&9/bounty buy &8- &dCompra sua própria cabeça por {buy_back_interest}x o preço, seu otário.'
+  buy-immunity:
+    permanent:
+    - '&9/bounty immunity &8- &dCompra imunidade permanente por {permanent_cost}, seu cagão.'
+    scaling:
+    - '&9/bounty immunity (preço) &8- &dCompra imunidade por {scaling_ratio}x o preço que você gastar.'
+    time:
+    - '&9/bounty immunity (preço) &8- &dCompra imunidade por preço * {time_immunity}.'
+  remove-immunity:
+  - '&9/bounty immunity remove &8- &dTira sua imunidade de merda.'
+  remove-set:
+  - '&9/bounty remove (jogador) &8- &dTira as recompensas que você botou num cara.'
+  poster-own:
+  - '&9/bounty poster (jogador) &8- &dTe dá um cartaz de procurado de um merda.'
+  poster-other:
+  - '&9/bounty poster (jogador) (receptor) &8- &dDá pro receptor um cartaz de um merda.'
+  tracker-own:
+  - '&9/bounty tracker (jogador) &8- &dTe dá uma bússola pra achar um fudido.'
+  tracker-other:
+  - '&9/bounty tracker (jogador) (receptor) &8- &dDá pro receptor uma bússola pra achar um fudido.'
+  challenges:
+  - '&9/bounty challenges &8- &dAbre o menu de desafios de bosta.'
+  - '&9/bounty challenges claim <desafio #> &8- &d Pega a recompensa de um desafio.'
+  - '&9/bounty challenges check <desafio #> &8- &dMostra info do desafio no chat.'
+  hunt-start:
+  - '&9/bounty hunt &8- &dAbre o menu de caçada.'
+  - '&9/bounty hunt (jogador) (tempo) &8- &dComeça uma caçada num arrombado.'
+  hunt-participate:
+  - '&9/bounty hunt join (jogador) &8- &dEntra na caçada de um cara.'
+  - '&9/bounty hunt leave (jogador) &8- &dVaza da caçada de um cara.'
+  - '&9/bounty hunt list &8- &dLista as caçadas ativas.'
+  admin: #
+    - '&9/bounty immunity remove (jogador) &8- &dTira a imunidade de um bosta.'
+    - '&9/bounty remove (jogador) &8- &dTira todas as recompensas de um fudido.'
+    - '&9/bounty remove (jogador) from (mandante) &8- &dTira uma recompensa específica.'
+    - '&9/bounty edit (jogador) (valor) &8- &dEdita a recompensa total de um cara.'
+    - '&9/bounty edit (jogador) from (mandante) (valor) &8- &dEdita uma recompensa específica.'
+    - '&9/bounty stat (all/kills/claimed/deaths/set/immunity) (jogador) edit (mudança) &8- &dEdita o status de um merda.'
+    - '&9/bounty stat (all/kills/claimed/deaths/set/immunity) (jogador) setValue (novo valor) &8- &dDefine o status de um merda.'
+    - '&9/bounty board <rank> &8- &dCria um placar dos fudidos.'
+    - '&9/bounty board clear &8- &dRemove todos os placares de merda.'
+    - '&9/bounty board remove &8- &dRemove um placar de bosta.'
+    - '&9/bounty cleanEntities <raio> &8- &dLimpa as entidades de recompensa.'
+    - '&9/bounty reload &8- &dRecarrega a porra do plugin.'
+    - '&9/bounty debug &8- &dMostra info e ajuda adicional dessa merda.'
+    - '&9/bounty pause/unpause &8- &dPausa/despausa todas as funções de recompensa.'
+    - '&9/bountyadmin (jogador) <comando> &7- &dRoda um comando de recompensa por um jogador.'
+  immune:
+  - '&dNota: Você é imune a recompensas, seu cagão do caralho.'
+tutorial:
+  run-command-hover: '&eRodar Comando, seu merda'
+  suggest-command-hover: '&eSugerir Comando, seu bosta'
+  broadcast:
+  - '                       &e&lNOTIFICAÇÃO DE MERDA'
+  - Receber mensagem de toda recompensa é um saco.
+  - Desativa essa porra que não te interessa com &6{run_command=/bounty bdc}&f.
+  bounty-information:
+  - '                      &e&lINFO DE RECOMPENSA'
+  - Pra ver as recompensas, abre o menu com &6{run_command=/bounty}&f. Pra
+  - ver no chat, digita &6{run_command=/bounty list}&f. Pra saber mais
+  - sobre uma recompensa de merda, roda o comando
+  - '&6{suggest_command=/bounty check (jogador)}&f. Isso mostra todo arrombado
+  - que botou recompensa nesse fudido.'
+  bounty-statistics:
+  - '                        &e&lSTATUS DOS FUDIDOS'
+  - Um monte de status de merda são registrados pra fazer
+  - 'parte dos placares. Os valores são:'
+  - '- Recompensa total acumulada. (All)'
+  - '- Abates de procurados. (Kills)'
+  - '- Grana pega de recompensa. (Claimed)'
+  - '- Mortes com recompensa. (Deaths)'
+  - '- Imunidade atual. (Immunity)'
+  - Pode ver seus valores de merda com &6{suggest_command=/bounty stat (palavra-chave)}&f.
+  - As palavras-chave tão entre parênteses. Pra abrir o placar
+  - dos fodidos, digita {suggest_command=/bounty top (palavra-chave)}&f. Pode ver no
+  - chat adicionando "list" no final da porra do comando.
+  bounty-whitelist:
+  - '                        &e&lLISTA DE PROTEGIDOS'
+  - Você pode escolher até 10 merdas pra proteger
+  - numa recompensa. Cada Zé Ruela a mais custa
+  - {whitelist_cost}&f a mais. Abre o menu com
+  - &6{run_command=/bounty whitelist}&f. Pra editar, faz
+  - '&6{run_command=/bounty whitelist (add/remove/set) (protegidos)}&f.'
+  - Pode botar vários nomes separados por espaço se não for
+  - um completo analfabeto. Pra ver seus protegidos no chat, faz
+  - '&6{run_command=/bounty whitelist view}&f. Pode limpar essa merda'
+  - fazendo &6{run_command=/bounty whitelist reset}&f.
+  variable-whitelist:
+    - '                       &e&lLISTA DE PROTEGIDOS VARIÁVEL'
+    - 'Não se preocupa se esquecer uns merdas. Pode mudar'
+    - 'sua lista, e todas as recompensas que você botou vão'
+    - 'ter a lista de protegidos trocada.'
+  fixed-whitelist:
+    - '                         &e&lLISTA DE PROTEGIDOS FIXA'
+    - 'Tem que definir seus protegidos ANTES de botar a recompensa, seu burro.'
+    - 'Mudar a lista depois não vai mudar porra nenhuma'
+    - 'nas recompensas que já foram colocadas.'
+  bounty-set:
+  - '                      &e&lCOLOCANDO RECOMPENSA'
+  - 'Botar recompensa é fácil pra caralho. Só precisa de 2 merdas:'
+  - o nome do seu alvo, e o preço. Pode botar
+  - pelo menu com &6{run_command=/bounty set}&f ou &6{suggest_command=/bounty
+    (jogador)}&f.
+  - As recompensas tem uma taxa de {tax}%, pra te foder. Pode ver o
+  - custo no menu. Pra botar só com comando,
+  - 'usa &6{suggest_command=/bounty (jogador) (valor)}&f. Pra pular a confirmação '
+  - de merda, bota &7--confirm&f no final.
+  bounty-buy:
+  - '                     &e&lCOMPRANDO SUA CABEÇA'
+  - Não gostou da recompensa em você? Pode comprar de volta
+  - sua própria cabeça por {buy_back_interest}% do custo. Pra fazer
+  - essa cagada, clica com esquerdo na sua recompensa no menu ou faz
+  - '&6{run_command=/bounty buy}&f.'
+  immunity-general:
+  - '                              &e&lIMUNIDADE DE CAGÃO'
+  - Pra não pagar os juros absurdos quando compra
+  - sua própria cabeça, pode comprar imunidade.
+  permanent-immunity:
+  - '                      &e&lIMUNIDADE PERMANENTE'
+  - A imunidade é pra sempre e custa {permanent_cost}. Pra comprar,
+  - usa &6{run_command=/bounty immunity}&f.
+  scaling-immunity:
+  - '                      &e&lIMUNIDADE ESCALÁVEL'
+  - A imunidade te protege de recompensas abaixo de {scaling_ratio}x o preço
+  - que você gastar. Pra comprar, usa &6{suggest_command=/bounty immunity (preço)}&f.
+  time-immunity:
+  - '                        &e&lIMUNIDADE TEMPORÁRIA'
+  - A imunidade te protege pelo preço que você gastar multiplicado
+  - por {time_immunity} segundos. Pra comprar, usa &6{suggest_command=/bounty immunity
+    (preço)}&f.
+  remove-immunity:
+  - '                      &e&lREMOVER IMUNIDADE'
+  - Se sua imunidade de merda tá te enchendo o saco, pode tirar com
+  - '&6{run_command=/bounty immunity remove}. Não vai ter reembolso, seu otário.'
+  bounty-trackers:
+  - '                      &e&lRASTREADOR DE CORNO'
+  - Achar jogador é um saco, mas com o
+  - rastreador, foda-se! Você vai desbloquear
+  - a receita de um rastreador vazio no seu livro de receitas
+  - depois de botar uma recompensa. Um rastreador vazio pode ser combinado
+  - com a cabeça de um jogador pra rastrear um fudido. Pra reutilizar
+  - essa merda, joga num caldeirão cheio pra pegar
+  - o rastreador vazio de volta.
+  wanted-posters:
+  - '                      &e&lCARTAZ DE PROCURADO'
+  - Cartaz de procurado serve pra avisar os outros da
+  - recompensa que você botou. Pode craftar com um mapa
+  - vazio e a cabeça do fudido. Clica com direito
+  - num cartaz numa moldura com um rastreador vazio pra rastrear
+  - aquele merda. Joga o cartaz num caldeirão cheio pra
+  - limpar a bosta.
+  commands:
+  - '                               &e&lCOMANDOS'
+  - Pra ver os comandos que um bosta como você pode usar, digita &6{run_command=/bounty help}&f.

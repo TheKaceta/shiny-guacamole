@@ -1,0 +1,30 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 127.173.202.27
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1759205269057
+  login: 1759243434315
+money: '183.0000000000000056'
+last-account-name: Canelinha
+logoutlocation:
+  world: 1abe8100-d735-4f72-bd51-74b8644c1ed0
+  world-name: canelinha
+  x: 423.30000001192093
+  y: 65.0
+  z: 157.13130293428623
+  yaw: 132.45277404785156
+  pitch: 14.850272178649902

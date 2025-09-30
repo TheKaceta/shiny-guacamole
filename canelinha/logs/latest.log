@@ -1,0 +1,529 @@
+[11:59:19] [ServerMain/INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.7+6-LTS; Microsoft Microsoft-11369942) on Linux 6.8.0-1030-azure (amd64)
+[11:59:19] [ServerMain/INFO]: [bootstrap] Loading Purpur 1.21.8-2497-HEAD@a49cdb9 (2025-09-19T01:51:04Z) for Minecraft 1.21.8
+[11:59:19] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[11:59:20] [ServerMain/INFO]: [PluginInitializerManager] Initialized 13 plugins
+[11:59:20] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (13):
+ - ChestShop (3.12.2 (build 353)), Essentials (2.21.2), Geyser-Spigot (2.8.3-SNAPSHOT), GriefPrevention (16.18.4), HealthBar (1.8.1), LuckPerms (5.5.0), MoneyFromMobs (4.9), NotBounties (1.22.13), PlaceholderAPI (2.11.6), SkinsRestorer (15.8.0), SternalBoard (2.3.2), Vault (1.7.3-b131), floodgate (2.2.4-SNAPSHOT (b118-40d320a))
+[11:59:25] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[11:59:27] [ServerMain/INFO]: Loaded 1407 recipes
+[11:59:27] [ServerMain/INFO]: Loaded 1520 advancements
+[11:59:27] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[11:59:27] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 474.7ms
+[11:59:27] [Server thread/INFO]: Starting minecraft server version 1.21.8
+[11:59:27] [Server thread/INFO]: Loading properties
+[11:59:27] [Server thread/INFO]: This server is running Purpur version 1.21.8-2497-HEAD@a49cdb9 (2025-09-19T01:51:04Z) (Implementing API version 1.21.8-R0.1-SNAPSHOT)
+[11:59:27] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[11:59:27] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[11:59:27] [Server thread/INFO]: Using 4 threads for Netty based IO
+[11:59:28] [Server thread/INFO]: [MoonriseCommon] Paper is using 1 worker threads, 1 I/O threads
+[11:59:28] [Server thread/INFO]: [ChunkTaskScheduler] Chunk system is using population gen parallelism: true
+[11:59:29] [Server thread/INFO]: Default game type: SURVIVAL
+[11:59:29] [Server thread/INFO]: Generating keypair
+[11:59:29] [Server thread/INFO]: Starting Minecraft server on *:25565
+[11:59:29] [Server thread/INFO]: Using epoll channel type
+[11:59:29] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[11:59:29] [Server thread/INFO]: Paper: Using OpenSSL 1.1.x (Linux x86_64) cipher from Velocity.
+[11:59:29] [Server thread/INFO]: [SpigotLibraryLoader] [NotBounties] Loading 2 libraries... please wait
+[11:59:30] [Server thread/INFO]: [SpigotLibraryLoader] [NotBounties] Loaded library /workspaces/codespaces-jupyter/canelinha/libraries/com/mysql/mysql-connector-j/9.2.0/mysql-connector-j-9.2.0.jar
+[11:59:30] [Server thread/INFO]: [SpigotLibraryLoader] [NotBounties] Loaded library /workspaces/codespaces-jupyter/canelinha/libraries/com/google/protobuf/protobuf-java/4.29.0/protobuf-java-4.29.0.jar
+[11:59:30] [Server thread/INFO]: [SpigotLibraryLoader] [NotBounties] Loaded library /workspaces/codespaces-jupyter/canelinha/libraries/io/lettuce/lettuce-core/6.6.0.RELEASE/lettuce-core-6.6.0.RELEASE.jar
+[11:59:30] [Server thread/INFO]: [SpigotLibraryLoader] [NotBounties] Loaded library /workspaces/codespaces-jupyter/canelinha/libraries/redis/clients/authentication/redis-authx-core/0.1.1-beta2/redis-authx-core-0.1.1-beta2.jar
+[11:59:30] [Server thread/INFO]: [SpigotLibraryLoader] [NotBounties] Loaded library /workspaces/codespaces-jupyter/canelinha/libraries/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar
+[11:59:30] [Server thread/INFO]: [SpigotLibraryLoader] [NotBounties] Loaded library /workspaces/codespaces-jupyter/canelinha/libraries/io/netty/netty-common/4.1.118.Final/netty-common-4.1.118.Final.jar
+[11:59:30] [Server thread/INFO]: [SpigotLibraryLoader] [NotBounties] Loaded library /workspaces/codespaces-jupyter/canelinha/libraries/io/netty/netty-handler/4.1.118.Final/netty-handler-4.1.118.Final.jar
+[11:59:30] [Server thread/INFO]: [SpigotLibraryLoader] [NotBounties] Loaded library /workspaces/codespaces-jupyter/canelinha/libraries/io/netty/netty-resolver/4.1.118.Final/netty-resolver-4.1.118.Final.jar
+[11:59:30] [Server thread/INFO]: [SpigotLibraryLoader] [NotBounties] Loaded library /workspaces/codespaces-jupyter/canelinha/libraries/io/netty/netty-buffer/4.1.118.Final/netty-buffer-4.1.118.Final.jar
+[11:59:30] [Server thread/INFO]: [SpigotLibraryLoader] [NotBounties] Loaded library /workspaces/codespaces-jupyter/canelinha/libraries/io/netty/netty-transport-native-unix-common/4.1.118.Final/netty-transport-native-unix-common-4.1.118.Final.jar
+[11:59:30] [Server thread/INFO]: [SpigotLibraryLoader] [NotBounties] Loaded library /workspaces/codespaces-jupyter/canelinha/libraries/io/netty/netty-codec/4.1.118.Final/netty-codec-4.1.118.Final.jar
+[11:59:30] [Server thread/INFO]: [SpigotLibraryLoader] [NotBounties] Loaded library /workspaces/codespaces-jupyter/canelinha/libraries/io/netty/netty-transport/4.1.118.Final/netty-transport-4.1.118.Final.jar
+[11:59:30] [Server thread/INFO]: [SpigotLibraryLoader] [NotBounties] Loaded library /workspaces/codespaces-jupyter/canelinha/libraries/io/projectreactor/reactor-core/3.6.6/reactor-core-3.6.6.jar
+[11:59:30] [Server thread/INFO]: [SpigotLibraryLoader] [NotBounties] Loaded library /workspaces/codespaces-jupyter/canelinha/libraries/org/reactivestreams/reactive-streams/1.0.4/reactive-streams-1.0.4.jar
+[11:59:30] [Server thread/INFO]: [LuckPerms] Loading server plugin LuckPerms v5.5.0
+[11:59:30] [Server thread/INFO]: [floodgate] Loading server plugin floodgate v2.2.4-SNAPSHOT (b118-40d320a)
+[11:59:31] [Server thread/WARN]: [floodgate] en_ is not a supported Floodgate language.
+[11:59:31] [Server thread/INFO]: [floodgate] Took 774ms to boot Floodgate
+[11:59:31] [Server thread/INFO]: [PlaceholderAPI] Loading server plugin PlaceholderAPI v2.11.6
+[11:59:31] [Server thread/INFO]: [Vault] Loading server plugin Vault v1.7.3-b131
+[11:59:31] [Server thread/INFO]: [Geyser-Spigot] Loading server plugin Geyser-Spigot v2.8.3-SNAPSHOT
+[11:59:31] [Server thread/INFO]: [Geyser-Spigot] Loading extensions...
+[11:59:31] [Server thread/INFO]: [Geyser-Spigot] Loaded 0 extension(s)
+[11:59:31] [Server thread/INFO]: [SkinsRestorer] Loading server plugin SkinsRestorer v15.8.0
+[11:59:31] [Server thread/INFO]: [Essentials] Loading server plugin Essentials v2.21.2
+[11:59:31] [Server thread/INFO]: [GriefPrevention] Loading server plugin GriefPrevention v16.18.4
+[11:59:31] [Server thread/INFO]: [HealthBar] Loading server plugin HealthBar v1.8.1
+[11:59:31] [Server thread/INFO]: [NotBounties] Loading server plugin NotBounties v1.22.13
+[11:59:31] [Server thread/INFO]: [MoneyFromMobs] Loading server plugin MoneyFromMobs v4.9
+[11:59:31] [Server thread/INFO]: [ChestShop] Loading server plugin ChestShop v3.12.2 (build 353)
+[11:59:31] [Server thread/INFO]: [ChestShop] GriefPrevention version 16.18.4 loaded.
+[11:59:31] [Server thread/INFO]: [SternalBoard] Loading server plugin SternalBoard v2.3.2
+[11:59:31] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[11:59:31] [Server thread/INFO]: [LuckPerms] Enabling LuckPerms v5.5.0
+[11:59:32] [Server thread/INFO]:         __    
+[11:59:32] [Server thread/INFO]:   |    |__)   LuckPerms v5.5.0
+[11:59:32] [Server thread/INFO]:   |___ |      Running on Bukkit - Purpur
+[11:59:32] [Server thread/INFO]: 
+[11:59:32] [Server thread/INFO]: [LuckPerms] Loading configuration...
+[11:59:32] [Server thread/INFO]: [LuckPerms] Loading storage provider... [H2]
+[11:59:32] [Server thread/INFO]: [LuckPerms] Loading internal permission managers...
+[11:59:32] [Server thread/INFO]: [LuckPerms] Performing initial data load...
+[11:59:33] [Server thread/INFO]: [LuckPerms] Successfully enabled. (took 1171ms)
+[11:59:33] [Server thread/INFO]: [Vault] Enabling Vault v1.7.3-b131
+[11:59:33] [Server thread/INFO]: [Vault] [Economy] Essentials Economy found: Waiting
+[11:59:33] [Server thread/INFO]: [Vault] [Permission] SuperPermissions loaded as backup permission system.
+[11:59:33] [Server thread/INFO]: [Vault] Enabled Version 1.7.3-b131
+[11:59:33] [Server thread/INFO]: [LuckPerms] Registered Vault permission & chat hook.
+[11:59:33] [Server thread/INFO]: [SkinsRestorer] Enabling SkinsRestorer v15.8.0
+[11:59:33] [Server thread/INFO]: [SkinsRestorer] Running on Minecraft 1.21.8.
+[11:59:33] [Server thread/INFO]: [SkinsRestorer] Floodgate skin listener registered
+[11:59:34] [Server thread/INFO]: [SkinsRestorer] Using paper join listener!
+[11:59:34] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: skinsrestorer [15.8.0]
+[11:59:34] [Server thread/INFO]: [SkinsRestorer] PlaceholderAPI expansion registered!
+[11:59:34] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[11:59:34] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[11:59:34] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[11:59:34] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[11:59:34] [Server thread/INFO]: Preparing level "canelinha"
+[11:59:34] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
+[11:59:34] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     +==================+
+[11:59:34] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |   SkinsRestorer  |
+[11:59:34] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |------------------|
+[11:59:34] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |  Standalone Mode |
+[11:59:34] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     +==================+
+[11:59:34] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
+[11:59:34] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     Version: 15.8.0
+[11:59:34] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     Commit: 752814e
+[11:59:34] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     This is the latest version!
+[11:59:34] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
+[11:59:34] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] Do you have issues? Read our troubleshooting guide: https://skinsrestorer.net/docs/troubleshooting
+[11:59:34] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] Want to support SkinsRestorer? Consider donating: https://skinsrestorer.net/donate
+[11:59:35] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[11:59:35] [Server thread/INFO]: Preparing spawn area: 0%
+[11:59:35] [Server thread/INFO]: Preparing spawn area: 2%
+[11:59:36] [Server thread/INFO]: Preparing spawn area: 34%
+[11:59:36] [Server thread/INFO]: Time elapsed: 1101 ms
+[11:59:36] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
+[11:59:36] [Server thread/INFO]: Preparing spawn area: 0%
+[11:59:36] [Server thread/INFO]: Time elapsed: 293 ms
+[11:59:36] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
+[11:59:36] [Server thread/INFO]: Preparing spawn area: 0%
+[11:59:36] [Server thread/INFO]: Time elapsed: 111 ms
+[11:59:36] [Server thread/INFO]: [floodgate] Enabling floodgate v2.2.4-SNAPSHOT (b118-40d320a)
+[11:59:37] [Server thread/INFO]: [PlaceholderAPI] Enabling PlaceholderAPI v2.11.6
+[11:59:37] [Server thread/INFO]: [PlaceholderAPI] Fetching available expansion information...
+[11:59:37] [Server thread/INFO]: [Geyser-Spigot] Enabling Geyser-Spigot v2.8.3-SNAPSHOT
+[11:59:38] [Server thread/INFO]: [Essentials] Enabling Essentials v2.21.2
+[11:59:38] [Server thread/INFO]: [Essentials] Attempting to convert old kits in config.yml to new kits.yml
+[11:59:38] [Server thread/INFO]: [Essentials] No kits found to migrate.
+[11:59:39] [Server thread/INFO]: [Essentials] Selected Paper Server State Provider as the provider for ServerStateProvider
+[11:59:39] [Server thread/INFO]: [Essentials] Selected 1.21+ InventoryView Interface ABI Provider as the provider for InventoryViewProvider
+[11:59:39] [Server thread/INFO]: [Essentials] Selected 1.21.4+ Sync Commands Provider as the provider for SyncCommandsProvider
+[11:59:39] [Server thread/INFO]: [Essentials] Selected Paper Tick Count Provider as the provider for TickCountProvider
+[11:59:39] [Server thread/INFO]: [Essentials] Selected Legacy Biome Name Provider as the provider for BiomeNameProvider
+[11:59:39] [Server thread/INFO]: [Essentials] Selected 1.8.3+ Spawner Item Provider as the provider for SpawnerItemProvider
+[11:59:39] [Server thread/INFO]: [Essentials] Selected 1.11+ Item Unbreakable Provider as the provider for ItemUnbreakableProvider
+[11:59:39] [Server thread/INFO]: [Essentials] Selected 1.20.6+ Potion Meta Provider as the provider for PotionMetaProvider
+[11:59:39] [Server thread/INFO]: [Essentials] Selected 1.12.2+ Player Locale Provider as the provider for PlayerLocaleProvider
+[11:59:39] [Server thread/INFO]: [Essentials] Selected Paper Container Provider as the provider for ContainerProvider
+[11:59:39] [Server thread/INFO]: [Essentials] Selected 1.20.5+ Banner Data Provider as the provider for BannerDataProvider
+[11:59:39] [Server thread/INFO]: [Essentials] Selected 1.12+ Spawner Block Provider as the provider for SpawnerBlockProvider
+[11:59:39] [Server thread/INFO]: [Essentials] Selected 1.20.4+ Damage Event Provider as the provider for DamageEventProvider
+[11:59:39] [Server thread/INFO]: [Essentials] Selected Paper Serialization Provider as the provider for SerializationProvider
+[11:59:39] [Server thread/INFO]: [Essentials] Selected Reflection Online Mode Provider as the provider for OnlineModeProvider
+[11:59:39] [Server thread/INFO]: [Essentials] Selected Paper Biome Key Provider as the provider for BiomeKeyProvider
+[11:59:39] [Server thread/INFO]: [Essentials] Selected 1.13+ Spawn Egg Provider as the provider for SpawnEggProvider
+[11:59:39] [Server thread/INFO]: [Essentials] Selected Paper Material Tag Provider as the provider for MaterialTagProvider
+[11:59:39] [Server thread/INFO]: [Essentials] Selected Paper Known Commands Provider as the provider for KnownCommandsProvider
+[11:59:39] [Server thread/INFO]: [Essentials] Selected 1.14+ Sign Data Provider as the provider for SignDataProvider
+[11:59:39] [Server thread/INFO]: [Essentials] Selected 1.17.1+ World Info Provider as the provider for WorldInfoProvider
+[11:59:39] [Server thread/INFO]: [Essentials] Selected Reflection Formatted Command Alias Provider as the provider for FormattedCommandAliasProvider
+[11:59:39] [Server thread/INFO]: [Essentials] Selected 1.14.4+ Persistent Data Container Provider as the provider for PersistentDataProvider
+[11:59:39] [Server thread/INFO]: [Essentials] Loaded 43880 items from items.json.
+[11:59:39] [Server thread/INFO]: [Essentials] Using locale en
+[11:59:39] [Server thread/INFO]: [Essentials] ServerListPingEvent: Spigot iterator API
+[11:59:39] [Server thread/INFO]: [Essentials] Starting Metrics. Opt-out using the global bStats config.
+[11:59:39] [Server thread/INFO]: [Vault] [Economy] Essentials Economy hooked.
+[11:59:39] [Server thread/INFO]: [Essentials] Using Vault based permissions (LuckPerms)
+[11:59:39] [Server thread/INFO]: [GriefPrevention] Enabling GriefPrevention v16.18.4
+[11:59:39] [Server thread/INFO]: [GriefPrevention] Finished loading configuration.
+[11:59:39] [Server thread/INFO]: [GriefPrevention] 9 total claims loaded.
+[11:59:39] [Server thread/INFO]: [GriefPrevention] Customizable messages loaded.
+[11:59:39] [Server thread/INFO]: [GriefPrevention] Finished loading data (File Mode).
+[11:59:40] [Server thread/INFO]: [GriefPrevention] Boot finished.
+[11:59:40] [Server thread/INFO]: [HealthBar] Enabling HealthBar v1.8.1
+[11:59:40] [Server thread/INFO]: Looking for compatible plugins...
+[11:59:40] [Server thread/INFO]: [NotBounties] Enabling NotBounties v1.22.13
+[11:59:41] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: notbounties [1.22.13]
+[11:59:41] [Server thread/INFO]: [MoneyFromMobs] Enabling MoneyFromMobs v4.9
+[11:59:41] [Server thread/INFO]: [MoneyFromMobs] Successfully loaded Looting multiplier of 10% per level of enchantment
+[11:59:41] [Server thread/INFO]: [MoneyFromMobs] Successfully loaded World multiplier of 5% For World: world1
+[11:59:41] [Server thread/INFO]: [MoneyFromMobs] Successfully loaded World multiplier of 10% For World: world2
+[11:59:41] [Server thread/INFO]: [MoneyFromMobs] Successfully loaded Permission multiplier of 5% For Permission Group: PermissionGroup1
+[11:59:41] [Server thread/INFO]: [MoneyFromMobs] Successfully loaded Permission multiplier of 10% For Permission Group: PermissionGroup2
+[11:59:41] [Server thread/INFO]: [MoneyFromMobs] Successfully loaded Player Death multiplier of 5% For Permission Group: PermissionGroup1
+[11:59:41] [Server thread/INFO]: [MoneyFromMobs] Successfully loaded Player Death multiplier of 10% For Permission Group: PermissionGroup2
+[11:59:41] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: moneyfrommobs [4.9]
+[11:59:41] [Server thread/INFO]: [MoneyFromMobs] Found PlaceholderAPI and expansion successfully registered 
+[11:59:41] [Server thread/INFO]: [ChestShop] Enabling ChestShop v3.12.2 (build 353)
+[11:59:41] [Server thread/INFO]: [ChestShop] Found locales zh_tw, zh, vi, uk, tr, sv, sr, ru, ro, pt_br, pl, no, nl, ko, ja, it, hu, he, fr, fi, es_mx, es, en, el, de, da, cs, ca, ar, af
+[11:59:42] [Server thread/INFO]: [ChestShop] Using EssentialsX Economy as the Economy provider now.
+[11:59:42] [Server thread/INFO]: [ChestShop] Vault loaded!
+[11:59:42] [Server thread/INFO]: [ChestShop] Using Paper's BlockDestroyEvent instead of the BlockPhysicsEvent!
+[11:59:42] [Server thread/INFO]: [ChestShop] Auto-updater is disabled. If you want the plugin to automatically download new releases then set 'TURN_OFF_UPDATES' to 'false' in your config.yml!
+[11:59:42] [Server thread/INFO]: [SternalBoard] Enabling SternalBoard v2.3.2
+[11:59:42] [Server thread/INFO]: [INFO] Starting SternalBoard Plugin
+[11:59:42] [Server thread/INFO]: [spark] Starting background profiler...
+[11:59:43] [Server thread/INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+[11:59:43] [Server thread/INFO]: [Geyser-Spigot] ******************************************
+[11:59:43] [Server thread/INFO]: [Geyser-Spigot] 
+[11:59:43] [Server thread/INFO]: [Geyser-Spigot] Loading Geyser version 2.8.3-b939 (git-master-1600ccb)
+[11:59:43] [Server thread/INFO]: [Geyser-Spigot] 
+[11:59:43] [Server thread/INFO]: [Geyser-Spigot] ******************************************
+[11:59:47] [GeyserServer-6-1/INFO]: [Geyser-Spigot] Started Geyser on UDP port 25565
+[11:59:47] [Server thread/INFO]: [Geyser-Spigot] Done (4.293s)! Run /geyser help for help!
+[11:59:47] [Server thread/INFO]: Done preparing level "canelinha" (13.210s)
+[11:59:47] [Server thread/INFO]: Running delayed init tasks
+[11:59:47] [Server thread/INFO]: [Essentials] Essentials found a compatible payment resolution method: Vault Compatibility Layer (v1.7.3-b131)!
+[11:59:47] [Craft Scheduler Thread - 2 - Essentials/INFO]: [Essentials] Fetching version information...
+[11:59:47] [Craft Scheduler Thread - 6 - Vault/INFO]: [Vault] Checking for Updates ... 
+[11:59:47] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: bungee [2.3]
+[11:59:47] [Server thread/WARN]: [PlaceholderAPI] Cannot load expansion playerstats due to a missing plugin: PlayerStats
+[11:59:47] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: player [2.0.8]
+[11:59:47] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: vault [1.8.3]
+[11:59:47] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: essentials [1.5.2]
+[11:59:47] [Server thread/INFO]: 4 placeholder hook(s) registered!
+[11:59:47] [Server thread/INFO]: Done (29.179s)! For help, type "help"
+[11:59:47] [Craft Scheduler Thread - 6 - Vault/INFO]: [Vault] No new version available
+[12:02:00] [User Authenticator #0/INFO]: UUID of player NissanBW is b4e0e4de-6957-3b9e-9149-99e1e01658e8
+[12:02:00] [Server thread/INFO]: [HorriblePlayerLoginEventHack] You have plugins listening to the PlayerLoginEvent, this will cause re-configuration APIs to be unavailable: [LuckPerms, SkinsRestorer, Essentials, GriefPrevention]
+[12:02:02] [Server thread/INFO]: NissanBW joined the game
+[12:02:02] [Server thread/INFO]: NissanBW[/127.33.51.99:54353] logged in with entity id 48 at ([canelinha]-2951.5, 67.0, 561.5)
+[12:04:00] [Server thread/INFO]: NissanBW lost connection: Disconnected
+[12:04:00] [Server thread/INFO]: NissanBW left the game
+[12:04:06] [User Authenticator #1/INFO]: UUID of player NissanBW is b4e0e4de-6957-3b9e-9149-99e1e01658e8
+[12:04:07] [Server thread/INFO]: NissanBW joined the game
+[12:04:07] [Server thread/INFO]: NissanBW[/127.33.51.99:51917] logged in with entity id 445 at ([canelinha]-2953.8158556676963, 67.0, 559.0089530041628)
+[12:04:19] [User Authenticator #1/INFO]: UUID of player TRASH is 9106b259-2bca-3da0-b8c7-04f334646669
+[12:04:21] [Server thread/INFO]: TRASH joined the game
+[12:04:21] [Server thread/INFO]: TRASH[/127.136.96.69:41753] logged in with entity id 484 at ([canelinha]407.76892932693283, 68.0, 149.7898077575844)
+[12:06:26] [Async Chat Thread - #0/INFO]: [Not Secure] <TRASH> cuida
+[12:07:03] [Async Chat Thread - #0/INFO]: [Not Secure] <TRASH> avia
+[12:08:06] [Async Chat Thread - #2/INFO]: [Not Secure] <TRASH> vai nao ?
+[12:08:06] [Server thread/INFO]: NissanBW was slain by Zombified Piglin
+[12:08:23] [Async Chat Thread - #2/INFO]: [Not Secure] <TRASH> chega ae
+[12:11:12] [Server thread/INFO]: NissanBW has made the advancement [Cover Me with Diamonds]
+[12:11:23] [Async Chat Thread - #4/INFO]: [Not Secure] <TRASH> dps dou mais cois
+[12:11:47] [Async Chat Thread - #4/INFO]: [Not Secure] <NissanBW> cade os meus itens
+[12:11:52] [Async Chat Thread - #4/INFO]: [Not Secure] <TRASH> ta la
+[12:11:58] [Async Chat Thread - #4/INFO]: [Not Secure] <NissanBW> la aonde
+[12:12:01] [Async Chat Thread - #4/INFO]: [Not Secure] <TRASH> no nether
+[12:12:10] [Async Chat Thread - #4/INFO]: [Not Secure] <TRASH> n sumiu ainda pq n ficou niguem la
+[12:12:11] [Async Chat Thread - #4/INFO]: [Not Secure] <NissanBW> da comida ai
+[12:12:40] [Async Chat Thread - #4/INFO]: [Not Secure] <TRASH> vai por aqui
+[12:12:45] [Async Chat Thread - #4/INFO]: [Not Secure] <TRASH> vem
+[12:15:49] [Server thread/INFO]: NissanBW lost connection: Disconnected
+[12:15:49] [Server thread/INFO]: NissanBW left the game
+[12:28:24] [User Authenticator #2/INFO]: UUID of player NissanBW is b4e0e4de-6957-3b9e-9149-99e1e01658e8
+[12:28:26] [Server thread/INFO]: NissanBW joined the game
+[12:28:26] [Server thread/INFO]: NissanBW[/127.33.51.99:43931] logged in with entity id 6344 at ([canelinha_nether]110.36877729933043, 74.0, 3.835935319416751)
+[12:32:53] [Async Chat Thread - #6/INFO]: [Not Secure] <TRASH> viado oq tu quer nesse nether
+[12:36:37] [Server thread/INFO]: TRASH lost connection: Disconnected
+[12:36:37] [Server thread/INFO]: TRASH left the game
+[12:51:14] [Server thread/INFO]: NissanBW lost connection: Disconnected
+[12:51:14] [Server thread/INFO]: NissanBW left the game
+[12:59:32] [User Authenticator #3/INFO]: UUID of player TRASH is 9106b259-2bca-3da0-b8c7-04f334646669
+[12:59:33] [Server thread/INFO]: TRASH joined the game
+[12:59:33] [Server thread/INFO]: TRASH[/127.136.96.69:38783] logged in with entity id 10135 at ([canelinha]397.6943957205551, 68.0, 142.6775086529207)
+[12:59:40] [Async Chat Thread - #8/INFO]: [Not Secure] <TRASH> oi bb
+[13:00:03] [Async Chat Thread - #8/INFO]: [Not Secure] <TRASH> dc
+[13:11:05] [Server thread/INFO]: Unknown or incomplete command, see below for error
+vf<--[HERE]
+[13:22:03] [User Authenticator #4/INFO]: UUID of player NissanBW is b4e0e4de-6957-3b9e-9149-99e1e01658e8
+[13:22:05] [Server thread/INFO]: NissanBW joined the game
+[13:22:05] [Server thread/INFO]: NissanBW[/127.33.51.99:52099] logged in with entity id 13485 at ([canelinha]-2958.300000011921, 68.0, 549.1645769218007)
+[13:22:14] [Async Chat Thread - #10/INFO]: [Not Secure] <TRASH> oi moh
+[13:22:17] [Async Chat Thread - #10/INFO]: [Not Secure] <NissanBW> oi vd
+[13:22:22] [Async Chat Thread - #10/INFO]: [Not Secure] <TRASH> kssalssksks
+[13:22:43] [Async Chat Thread - #10/INFO]: [Not Secure] <TRASH> viu a ponte
+[13:22:48] [Async Chat Thread - #10/INFO]: [Not Secure] <NissanBW> ta daora
+[13:22:55] [Async Chat Thread - #10/INFO]: [Not Secure] <TRASH> ta precisando de q
+[13:23:02] [Async Chat Thread - #10/INFO]: [Not Secure] <NissanBW> sua boca <3
+[13:23:08] [Async Chat Thread - #10/INFO]: [Not Secure] <TRASH> é serio macho
+[13:23:11] [Async Chat Thread - #10/INFO]: [Not Secure] <TRASH> cola call
+[13:51:07] [Server thread/INFO]: NissanBW lost connection: Disconnected
+[13:51:07] [Server thread/INFO]: NissanBW left the game
+[13:51:58] [User Authenticator #5/INFO]: UUID of player NissanBW is b4e0e4de-6957-3b9e-9149-99e1e01658e8
+[13:51:58] [Server thread/INFO]: NissanBW joined the game
+[13:51:58] [Server thread/INFO]: NissanBW[/127.33.51.99:41615] logged in with entity id 24541 at ([canelinha]279.293282414031, 67.0, 6.628528158302694)
+[13:53:08] [Server thread/INFO]: NissanBW lost connection: Disconnected
+[13:53:08] [Server thread/INFO]: NissanBW left the game
+[13:54:13] [User Authenticator #6/INFO]: UUID of player NissanBW is b4e0e4de-6957-3b9e-9149-99e1e01658e8
+[13:54:13] [Server thread/INFO]: NissanBW joined the game
+[13:54:13] [Server thread/INFO]: NissanBW[/127.33.51.99:36661] logged in with entity id 27687 at ([canelinha]288.32568378629935, 67.0, -6.61146799029013)
+[13:55:44] [Server thread/INFO]: NissanBW lost connection: Disconnected
+[13:55:44] [Server thread/INFO]: NissanBW left the game
+[14:04:12] [GeyserServerChild-7-2/INFO]: [Geyser-Spigot] Player connected with username Santiago11158
+[14:04:12] [localSession-10-2/INFO]: [Geyser-Spigot] Santiago11158 (logged in as: Santiago11158) has connected to the Java server
+[14:04:12] [Server thread/INFO]: [floodgate] Floodgate player logged in as .Santiago11158 joined (UUID: 00000000-0000-0000-0009-01f617271ca6)
+[14:04:12] [Server thread/INFO]: .Santiago11158 joined the game
+[14:04:12] [Server thread/INFO]: .Santiago11158[/127.230.88.44:0] logged in with entity id 36124 at ([canelinha]536.5186, 111.0, 125.04515)
+[14:05:47] [GeyserServerChild-7-2/INFO]: [Geyser-Spigot] Santiago11158 has disconnected from the Java server because of Bedrock client disconnected
+[14:05:47] [Geyser Spigot connection thread-9-3/INFO]: [floodgate] Floodgate player logged in as .Santiago11158 disconnected
+[14:05:47] [Server thread/INFO]: .Santiago11158 lost connection: Disconnected
+[14:05:47] [Server thread/INFO]: .Santiago11158 left the game
+[14:08:16] [Server thread/INFO]: Unknown or incomplete command, see below for error
+jj<--[HERE]
+[14:23:55] [User Authenticator #7/INFO]: UUID of player NissanBW is b4e0e4de-6957-3b9e-9149-99e1e01658e8
+[14:23:55] [Server thread/INFO]: NissanBW joined the game
+[14:23:55] [Server thread/INFO]: NissanBW[/127.33.51.99:38887] logged in with entity id 53963 at ([canelinha]287.22223142652115, 63.0, 0.27437686681574147)
+[14:31:01] [Server thread/INFO]: NissanBW was kicked due to keepalive timeout!
+[14:31:01] [Server thread/INFO]: NissanBW lost connection: Timed out
+[14:31:01] [Server thread/INFO]: NissanBW left the game
+[14:31:52] [Server thread/INFO]: Unknown or incomplete command, see below for error
+mm<--[HERE]
+[14:32:16] [User Authenticator #8/INFO]: UUID of player NissanBW is b4e0e4de-6957-3b9e-9149-99e1e01658e8
+[14:32:16] [Server thread/INFO]: NissanBW joined the game
+[14:32:16] [Server thread/INFO]: NissanBW[/127.33.51.99:53849] logged in with entity id 63090 at ([canelinha]302.80759202360497, 67.0, 3.4826495246882665)
+[14:34:09] [Server thread/INFO]: NissanBW lost connection: Disconnected
+[14:34:09] [Server thread/INFO]: NissanBW left the game
+[14:34:49] [User Authenticator #9/INFO]: UUID of player NissanBW is b4e0e4de-6957-3b9e-9149-99e1e01658e8
+[14:34:50] [Server thread/INFO]: NissanBW joined the game
+[14:34:50] [Server thread/INFO]: NissanBW[/127.33.51.99:40079] logged in with entity id 64695 at ([canelinha]302.992022687481, 67.0, -5.423054690442748)
+[14:38:55] [Server thread/WARN]: Spruce Boat (vehicle of TRASH) moved wrongly! 0.285483666250002
+[14:38:55] [Server thread/WARN]: Spruce Boat (vehicle of TRASH) moved wrongly! 0.4206633305639116
+[14:38:55] [Server thread/WARN]: Spruce Boat (vehicle of TRASH) moved wrongly! 0.6571716389955782
+[14:43:53] [User Authenticator #10/INFO]: UUID of player Canelinha is 39a3709d-8a9a-3ff5-ab48-5b8a3adb3b2f
+[14:43:54] [Server thread/INFO]: Canelinha joined the game
+[14:43:54] [Server thread/INFO]: Canelinha[/127.173.202.27:39603] logged in with entity id 73996 at ([canelinha]423.30000001192093, 65.0, 157.13130293428623)
+[14:44:01] [Async Chat Thread - #12/INFO]: [Not Secure] <TRASH> carlos]
+[14:44:04] [Async Chat Thread - #12/INFO]: [Not Secure] <Canelinha> q
+[14:44:07] [Async Chat Thread - #12/INFO]: [Not Secure] <TRASH> vc tem neve
+[14:44:47] [Async Chat Thread - #12/INFO]: [Not Secure] <Canelinha> nn
+[14:45:02] [Async Chat Thread - #12/INFO]: [Not Secure] <TRASH> prr
+[14:49:30] [Async Chat Thread - #14/INFO]: [Not Secure] <Canelinha> dorme ae
+[14:49:37] [Async Chat Thread - #14/INFO]: [Not Secure] <TRASH> tou na agua
+[14:49:50] [Async Chat Thread - #14/INFO]: [Not Secure] <TRASH> vai deita
+[14:50:06] [Async Chat Thread - #14/INFO]: [Not Secure] <TRASH> deita
+[14:50:20] [Async Chat Thread - #14/INFO]: [Not Secure] <TRASH> nissan ta afk
+[14:50:25] [Async Chat Thread - #14/INFO]: [Not Secure] <Canelinha> dormind
+[14:50:44] [Async Chat Thread - #15/INFO]: [Not Secure] <NissanBW> cade vcs
+[14:50:48] [Async Chat Thread - #15/INFO]: [Not Secure] <Canelinha> dorme seu krai
+[14:50:57] [Async Chat Thread - #15/INFO]: [Not Secure] <NissanBW> cola call
+[14:50:58] [Async Chat Thread - #15/INFO]: [Not Secure] <NissanBW> Çc
+[14:51:01] [Async Chat Thread - #14/INFO]: [Not Secure] <Canelinha> to no trabalho
+[14:51:06] [Async Chat Thread - #14/INFO]: [Not Secure] <TRASH> ksksksk
+[14:51:11] [Async Chat Thread - #14/INFO]: [Not Secure] <NissanBW> jogando no pc do traba:
+[14:51:14] [Async Chat Thread - #14/INFO]: [Not Secure] <TRASH> safada
+[14:51:23] [Async Chat Thread - #14/INFO]: [Not Secure] <NissanBW> call trash
+[14:51:24] [Async Chat Thread - #14/INFO]: [Not Secure] <TRASH> dorme
+[14:51:47] [Async Chat Thread - #14/INFO]: [Not Secure] <TRASH> mds
+[14:51:59] [Async Chat Thread - #14/INFO]: [Not Secure] <NissanBW> br drome
+[14:52:01] [Async Chat Thread - #14/INFO]: [Not Secure] <NissanBW> dorrrme
+[14:52:13] [Async Chat Thread - #14/INFO]: [Not Secure] <TRASH> vai
+[14:52:15] [Async Chat Thread - #14/INFO]: [Not Secure] <TRASH> dorme
+[14:55:58] [Async Chat Thread - #16/INFO]: [Not Secure] <TRASH> ksssk a ilha de nissan
+[14:56:10] [Async Chat Thread - #16/INFO]: [Not Secure] <NissanBW> aonde tu ta
+[14:56:13] [Async Chat Thread - #16/INFO]: [Not Secure] <TRASH> casa
+[14:56:30] [Async Chat Thread - #16/INFO]: [Not Secure] <NissanBW> tu ta com minimap neh
+[14:56:39] [Async Chat Thread - #16/INFO]: [Not Secure] <TRASH> n
+[14:56:46] [Async Chat Thread - #16/INFO]: [Not Secure] <NissanBW> oxiii
+[14:56:48] [Async Chat Thread - #16/INFO]: [Not Secure] <TRASH> tava com a render no maximo
+[14:56:52] [Async Chat Thread - #16/INFO]: [Not Secure] <NissanBW> eu nn vejo a sua daqui
+[14:57:21] [Async Chat Thread - #16/INFO]: [Not Secure] <NissanBW> trash
+[14:57:25] [Async Chat Thread - #16/INFO]: [Not Secure] <NissanBW> acabou a terra
+[14:57:34] [Async Chat Thread - #16/INFO]: [Not Secure] <TRASH> parabes
+[14:57:46] [Async Chat Thread - #16/INFO]: [Not Secure] <NissanBW> ainda falta mt kkk
+[14:57:56] [Async Chat Thread - #16/INFO]: [Not Secure] <TRASH> tu q inventou de fz grande
+[14:59:28] [Async Chat Thread - #18/INFO]: [Not Secure] <TRASH> ou cade os vendedor
+[14:59:32] [Async Chat Thread - #18/INFO]: [Not Secure] <TRASH> n apareceu nenhum
+[14:59:46] [Async Chat Thread - #18/INFO]: [Not Secure] <NissanBW> praq
+[14:59:52] [Async Chat Thread - #18/INFO]: [Not Secure] <TRASH> corda
+[15:00:04] [Async Chat Thread - #18/INFO]: [Not Secure] <NissanBW> acabei de descobrir
+[15:00:10] [Async Chat Thread - #18/INFO]: [Not Secure] <NissanBW> q corda se faz kkk
+[15:00:14] [Async Chat Thread - #18/INFO]: [Not Secure] <TRASH> ss]
+[15:00:18] [Async Chat Thread - #18/INFO]: [Not Secure] <TRASH> com slime
+[15:00:24] [Async Chat Thread - #18/INFO]: [Not Secure] <NissanBW> vemk
+[15:00:29] [Async Chat Thread - #18/INFO]: [Not Secure] <TRASH> tu tem q?
+[15:00:36] [Async Chat Thread - #18/INFO]: [Not Secure] <NissanBW> corda
+[15:01:06] [Async Chat Thread - #18/INFO]: [Not Secure] <TRASH> pega ossp
+[15:01:08] [Async Chat Thread - #18/INFO]: [Not Secure] <TRASH> isso
+[15:01:21] [Async Chat Thread - #18/INFO]: [Not Secure] <TRASH> vlw
+[15:01:32] [Async Chat Thread - #18/INFO]: [Not Secure] <TRASH> so sem xp se n botava eficiencia
+[15:01:36] [Async Chat Thread - #19/INFO]: [Not Secure] <TRASH> deficiencia nela
+[15:01:52] [Async Chat Thread - #18/INFO]: [Not Secure] <TRASH> onde tu achou ?
+[15:02:32] [Server thread/INFO]: TRASH has made the advancement [Stay Hydrated!]
+[15:03:39] [Async Chat Thread - #20/INFO]: [Not Secure] <Canelinha> qm tem ferro ai?
+[15:03:55] [User Authenticator #11/INFO]: UUID of player NissanBK is d8d18c2d-7cd4-3613-9c11-0f60081107eb
+[15:03:57] [Server thread/INFO]: NissanBK joined the game
+[15:03:57] [Server thread/INFO]: NissanBK[/127.33.51.99:47599] logged in with entity id 88185 at ([canelinha_nether]35.02641398274035, 76.0, 53.43213453273197)
+[15:04:03] [Async Chat Thread - #20/INFO]: [Not Secure] <Canelinha> homi sfdr
+[15:04:07] [Async Chat Thread - #20/INFO]: [Not Secure] <Canelinha> use uma conta só
+[15:04:19] [Async Chat Thread - #20/INFO]: [Not Secure] <NissanBK> pera
+[15:07:20] [Server thread/INFO]: NissanBW was blown up by Creeper
+[15:07:53] [Server thread/INFO]: Canelinha issued server command: /bounty reload
+[15:07:53] [Server thread/ERROR]: Cannot load plugins/NotBounties/language.yml
+org.bukkit.configuration.InvalidConfigurationException: while parsing a block mapping
+ in 'reader', line 300, column 3:
+      run-command-hover: '&eRodar Coma ... 
+      ^
+expected <block end>, but found '<anchor>'
+ in 'reader', line 330, column 21:
+      - {whitelist_cost}&f a mais. Abre o menu com
+                        ^
+
+	at org.bukkit.configuration.file.YamlConfiguration.loadFromString(YamlConfiguration.java:112) ~[purpur-api-1.21.8-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.configuration.file.FileConfiguration.load(FileConfiguration.java:160) ~[purpur-api-1.21.8-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.configuration.file.FileConfiguration.load(FileConfiguration.java:128) ~[purpur-api-1.21.8-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.configuration.file.YamlConfiguration.loadConfiguration(YamlConfiguration.java:310) ~[purpur-api-1.21.8-R0.1-SNAPSHOT.jar:?]
+	at NotBounties-1.22.13.jar/me.jadenp.notbounties.features.LanguageOptions.reloadOptions(LanguageOptions.java:66) ~[NotBounties-1.22.13.jar:?]
+	at NotBounties-1.22.13.jar/me.jadenp.notbounties.features.ConfigOptions.reloadOptions(ConfigOptions.java:238) ~[NotBounties-1.22.13.jar:?]
+	at NotBounties-1.22.13.jar/me.jadenp.notbounties.NotBounties.loadConfig(NotBounties.java:385) ~[NotBounties-1.22.13.jar:?]
+	at NotBounties-1.22.13.jar/me.jadenp.notbounties.ui.Commands.executeCommand(Commands.java:695) ~[NotBounties-1.22.13.jar:?]
+	at NotBounties-1.22.13.jar/me.jadenp.notbounties.ui.Commands.onCommand(Commands.java:65) ~[NotBounties-1.22.13.jar:?]
+	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:45) ~[purpur-api-1.21.8-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.command.brigadier.bukkit.BukkitCommandNode$BukkitBrigCommand.run(BukkitCommandNode.java:83) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at com.mojang.brigadier.context.ContextChain.runExecutable(ContextChain.java:73) ~[brigadier-1.3.10.jar:?]
+	at net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:30) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:13) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.commands.execution.UnboundEntryAction.lambda$bind$0(UnboundEntryAction.java:8) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.commands.execution.CommandQueueEntry.execute(CommandQueueEntry.java:5) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.commands.execution.ExecutionContext.runCommandQueue(ExecutionContext.java:105) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.commands.Commands.executeCommandInContext(Commands.java:465) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.commands.Commands.performCommand(Commands.java:371) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.commands.Commands.performCommand(Commands.java:359) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.performUnsignedChatCommand(ServerGamePacketListenerImpl.java:2394) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.lambda$handleChatCommand$15(ServerGamePacketListenerImpl.java:2367) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.server.TickTask.run(TickTask.java:18) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:155) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:24) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.server.MinecraftServer.doRunTask(MinecraftServer.java:1486) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.server.MinecraftServer.doRunTask(MinecraftServer.java:176) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:129) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.server.MinecraftServer.pollTaskInternal(MinecraftServer.java:1466) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1460) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.util.thread.BlockableEventLoop.managedBlock(BlockableEventLoop.java:139) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.server.MinecraftServer.managedBlock(MinecraftServer.java:1417) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.server.MinecraftServer.waitUntilNextTick(MinecraftServer.java:1425) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1302) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:313) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+Caused by: org.yaml.snakeyaml.parser.ParserException: while parsing a block mapping
+ in 'reader', line 300, column 3:
+      run-command-hover: '&eRodar Coma ... 
+      ^
+expected <block end>, but found '<anchor>'
+ in 'reader', line 330, column 21:
+      - {whitelist_cost}&f a mais. Abre o menu com
+                        ^
+
+	at org.yaml.snakeyaml.parser.ParserImpl$ParseBlockMappingKey.produce(ParserImpl.java:654) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.parser.ParserImpl.peekEvent(ParserImpl.java:161) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.comments.CommentEventsCollector$1.peek(CommentEventsCollector.java:57) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.comments.CommentEventsCollector$1.peek(CommentEventsCollector.java:43) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.comments.CommentEventsCollector.collectEvents(CommentEventsCollector.java:136) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.comments.CommentEventsCollector.collectEvents(CommentEventsCollector.java:116) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.composer.Composer.composeSequenceNode(Composer.java:284) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.composer.Composer.composeNode(Composer.java:207) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.composer.Composer.composeValueNode(Composer.java:369) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.composer.Composer.composeMappingChildren(Composer.java:348) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.composer.Composer.composeMappingNode(Composer.java:323) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.composer.Composer.composeNode(Composer.java:209) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.composer.Composer.composeValueNode(Composer.java:369) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.composer.Composer.composeMappingChildren(Composer.java:348) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.composer.Composer.composeMappingNode(Composer.java:323) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.composer.Composer.composeNode(Composer.java:209) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.composer.Composer.getNode(Composer.java:131) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.composer.Composer.getSingleNode(Composer.java:157) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.Yaml.compose(Yaml.java:575) ~[snakeyaml-2.2.jar:?]
+	at org.bukkit.configuration.file.YamlConfiguration.loadFromString(YamlConfiguration.java:105) ~[purpur-api-1.21.8-R0.1-SNAPSHOT.jar:?]
+	... 35 more
+[15:07:53] [Server thread/ERROR]: [NotBounties] Loaded an empty configuration for the language.yml file. Fix the YAML formatting errors, or the messages may not work!
+For more information on YAML formatting, see here: https://spacelift.io/blog/yaml
+[15:07:57] [Async Chat Thread - #22/INFO]: [Not Secure] <TRASH> q
+[15:08:01] [Server thread/INFO]: Canelinha issued server command: /bounty reload
+[15:08:01] [Server thread/ERROR]: Cannot load plugins/NotBounties/language.yml
+org.bukkit.configuration.InvalidConfigurationException: while parsing a block mapping
+ in 'reader', line 300, column 3:
+      run-command-hover: '&eRodar Coma ... 
+      ^
+expected <block end>, but found '<anchor>'
+ in 'reader', line 330, column 21:
+      - {whitelist_cost}&f a mais. Abre o menu com
+                        ^
+
+	at org.bukkit.configuration.file.YamlConfiguration.loadFromString(YamlConfiguration.java:112) ~[purpur-api-1.21.8-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.configuration.file.FileConfiguration.load(FileConfiguration.java:160) ~[purpur-api-1.21.8-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.configuration.file.FileConfiguration.load(FileConfiguration.java:128) ~[purpur-api-1.21.8-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.configuration.file.YamlConfiguration.loadConfiguration(YamlConfiguration.java:310) ~[purpur-api-1.21.8-R0.1-SNAPSHOT.jar:?]
+	at NotBounties-1.22.13.jar/me.jadenp.notbounties.features.LanguageOptions.reloadOptions(LanguageOptions.java:66) ~[NotBounties-1.22.13.jar:?]
+	at NotBounties-1.22.13.jar/me.jadenp.notbounties.features.ConfigOptions.reloadOptions(ConfigOptions.java:238) ~[NotBounties-1.22.13.jar:?]
+	at NotBounties-1.22.13.jar/me.jadenp.notbounties.NotBounties.loadConfig(NotBounties.java:385) ~[NotBounties-1.22.13.jar:?]
+	at NotBounties-1.22.13.jar/me.jadenp.notbounties.ui.Commands.executeCommand(Commands.java:695) ~[NotBounties-1.22.13.jar:?]
+	at NotBounties-1.22.13.jar/me.jadenp.notbounties.ui.Commands.onCommand(Commands.java:65) ~[NotBounties-1.22.13.jar:?]
+	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:45) ~[purpur-api-1.21.8-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.command.brigadier.bukkit.BukkitCommandNode$BukkitBrigCommand.run(BukkitCommandNode.java:83) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at com.mojang.brigadier.context.ContextChain.runExecutable(ContextChain.java:73) ~[brigadier-1.3.10.jar:?]
+	at net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:30) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:13) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.commands.execution.UnboundEntryAction.lambda$bind$0(UnboundEntryAction.java:8) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.commands.execution.CommandQueueEntry.execute(CommandQueueEntry.java:5) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.commands.execution.ExecutionContext.runCommandQueue(ExecutionContext.java:105) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.commands.Commands.executeCommandInContext(Commands.java:465) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.commands.Commands.performCommand(Commands.java:371) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.commands.Commands.performCommand(Commands.java:359) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.performUnsignedChatCommand(ServerGamePacketListenerImpl.java:2394) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.lambda$handleChatCommand$15(ServerGamePacketListenerImpl.java:2367) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.server.TickTask.run(TickTask.java:18) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:155) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:24) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.server.MinecraftServer.doRunTask(MinecraftServer.java:1486) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.server.MinecraftServer.doRunTask(MinecraftServer.java:176) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:129) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.server.MinecraftServer.pollTaskInternal(MinecraftServer.java:1466) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1460) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.util.thread.BlockableEventLoop.managedBlock(BlockableEventLoop.java:139) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.server.MinecraftServer.managedBlock(MinecraftServer.java:1417) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.server.MinecraftServer.waitUntilNextTick(MinecraftServer.java:1425) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1302) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:313) ~[purpur-1.21.8.jar:1.21.8-2497-a49cdb9]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+Caused by: org.yaml.snakeyaml.parser.ParserException: while parsing a block mapping
+ in 'reader', line 300, column 3:
+      run-command-hover: '&eRodar Coma ... 
+      ^
+expected <block end>, but found '<anchor>'
+ in 'reader', line 330, column 21:
+      - {whitelist_cost}&f a mais. Abre o menu com
+                        ^
+
+	at org.yaml.snakeyaml.parser.ParserImpl$ParseBlockMappingKey.produce(ParserImpl.java:654) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.parser.ParserImpl.peekEvent(ParserImpl.java:161) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.comments.CommentEventsCollector$1.peek(CommentEventsCollector.java:57) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.comments.CommentEventsCollector$1.peek(CommentEventsCollector.java:43) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.comments.CommentEventsCollector.collectEvents(CommentEventsCollector.java:136) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.comments.CommentEventsCollector.collectEvents(CommentEventsCollector.java:116) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.composer.Composer.composeSequenceNode(Composer.java:284) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.composer.Composer.composeNode(Composer.java:207) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.composer.Composer.composeValueNode(Composer.java:369) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.composer.Composer.composeMappingChildren(Composer.java:348) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.composer.Composer.composeMappingNode(Composer.java:323) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.composer.Composer.composeNode(Composer.java:209) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.composer.Composer.composeValueNode(Composer.java:369) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.composer.Composer.composeMappingChildren(Composer.java:348) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.composer.Composer.composeMappingNode(Composer.java:323) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.composer.Composer.composeNode(Composer.java:209) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.composer.Composer.getNode(Composer.java:131) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.composer.Composer.getSingleNode(Composer.java:157) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.Yaml.compose(Yaml.java:575) ~[snakeyaml-2.2.jar:?]
+	at org.bukkit.configuration.file.YamlConfiguration.loadFromString(YamlConfiguration.java:105) ~[purpur-api-1.21.8-R0.1-SNAPSHOT.jar:?]
+	... 35 more
+[15:08:01] [Server thread/ERROR]: [NotBounties] Loaded an empty configuration for the language.yml file. Fix the YAML formatting errors, or the messages may not work!
+For more information on YAML formatting, see here: https://spacelift.io/blog/yaml
+[15:08:14] [Server thread/INFO]: Canelinha issued server command: /bounty NissanBW
+[15:08:15] [Folia Async Scheduler Thread #140/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[15:08:38] [Async Chat Thread - #23/INFO]: [Not Secure] <TRASH> eu tenhp
+[15:08:40] [Async Chat Thread - #23/INFO]: [Not Secure] <TRASH> feerro
+[15:08:44] [Async Chat Thread - #23/INFO]: [Not Secure] <TRASH> bem grosso
+[15:08:53] [Async Chat Thread - #23/INFO]: [Not Secure] <TRASH> quer ?
+[15:10:09] [Server thread/INFO]: NissanBK lost connection: Disconnected
+[15:10:09] [Server thread/INFO]: NissanBK left the game
+[15:14:20] [Async Chat Thread - #24/INFO]: [Not Secure] <Canelinha> precisando de ferro, venha aq em casa
